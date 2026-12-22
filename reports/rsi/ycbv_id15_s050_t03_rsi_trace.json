@@ -1,0 +1,818 @@
+{
+  "episode_id": "441c971860f64bcc90e3a98fccbeb846",
+  "final_selection": {
+    "artifact_directory": "round1",
+    "metrics": {
+      "drop_pass_count": 0,
+      "dual_engine_pass": true,
+      "mujoco_pass": true,
+      "physx_pass": true,
+      "visual_gate_pass": false,
+      "visual_score_sum": 8
+    },
+    "ranking": [
+      false,
+      true,
+      0,
+      false,
+      8
+    ],
+    "round": 1
+  },
+  "frozen_policy": {
+    "coacd": {
+      "max_hulls": 48,
+      "seed": 0,
+      "threshold": 0.03,
+      "timeout_s": 180
+    },
+    "downstream_thresholds": "unchanged",
+    "false_carve_fraction_max": 0,
+    "force_hollowing": false,
+    "support_adjust": "unchanged"
+  },
+  "memory_committed": false,
+  "reflections": [
+    {
+      "defect_tags": [
+        "holes_or_floating_artifacts"
+      ],
+      "needs_retry": true,
+      "severity": "moderate",
+      "summary": "Observed diagnostics require retrieval.",
+      "telemetry": {
+        "drop_pass_count": 0,
+        "open_vessel": false,
+        "primary_view_index": 10,
+        "rest_pass": true,
+        "used_view_indices": [
+          10
+        ],
+        "views": [
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.4502762429514687,
+            "quality": 2.3773393117362973,
+            "sharpness": 2146.412539180936,
+            "view_index": 0
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.44315526255157883,
+            "quality": 2.437383741683095,
+            "sharpness": 2023.6148178091898,
+            "view_index": 2
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.4694385247027243,
+            "quality": 2.441534939305253,
+            "sharpness": 1999.8484513470794,
+            "view_index": 4
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.45145633158562487,
+            "quality": 2.468955300364368,
+            "sharpness": 1848.6791441389594,
+            "view_index": 6
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.4371746139005014,
+            "quality": 2.4855932189875642,
+            "sharpness": 1591.3957119286447,
+            "view_index": 8
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.3768095707895746,
+            "quality": 2.4920840414007177,
+            "sharpness": 1428.7217252421592,
+            "view_index": 10
+          }
+        ]
+      },
+      "trigger_stage": "L1"
+    },
+    {
+      "defect_tags": [
+        "dual_engine_unverified",
+        "geometry_incomplete"
+      ],
+      "needs_retry": true,
+      "severity": "moderate",
+      "summary": "Observed diagnostics require retrieval.",
+      "telemetry": {
+        "drop_pass_count": 0,
+        "open_vessel": false,
+        "primary_view_index": 8,
+        "rest_pass": false,
+        "used_view_indices": [
+          10,
+          8
+        ],
+        "views": [
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.4502762429514687,
+            "quality": 2.3773393117362973,
+            "sharpness": 2146.412539180936,
+            "view_index": 0
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.44315526255157883,
+            "quality": 2.437383741683095,
+            "sharpness": 2023.6148178091898,
+            "view_index": 2
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.4694385247027243,
+            "quality": 2.441534939305253,
+            "sharpness": 1999.8484513470794,
+            "view_index": 4
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.45145633158562487,
+            "quality": 2.468955300364368,
+            "sharpness": 1848.6791441389594,
+            "view_index": 6
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.4371746139005014,
+            "quality": 2.4855932189875642,
+            "sharpness": 1591.3957119286447,
+            "view_index": 8
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.3768095707895746,
+            "quality": 2.4920840414007177,
+            "sharpness": 1428.7217252421592,
+            "view_index": 10
+          }
+        ]
+      },
+      "trigger_stage": "L1"
+    }
+  ],
+  "retrieved_rules": [
+    {
+      "action_type": "reconstruct",
+      "params": {
+        "fallback": "multi_view",
+        "ranking": "quality_times_unoccluded",
+        "seed": 1,
+        "view_index": 8,
+        "view_selection_score": 2.4855932189875642
+      },
+      "rule_id": "R02_geometry_collapse_or_topology_retry"
+    }
+  ],
+  "rounds": [
+    {
+      "metrics": {
+        "drop_pass_count": 0,
+        "dual_engine_pass": true,
+        "mujoco_pass": true,
+        "physx_pass": true,
+        "visual_gate_pass": false,
+        "visual_score_sum": 8
+      },
+      "physics": {
+        "drop_pass_count": 0,
+        "geometry": {
+          "aperture_screen": {
+            "center_xy_m": [
+              0.012563158320851645,
+              0.03239916069860314
+            ],
+            "detected": false,
+            "lip_sectors": 6,
+            "lip_vertices": 708,
+            "reason": "discontinuous_lip"
+          },
+          "asset_to_first_camera_m": [
+            [
+              0.8249737014474539,
+              -0.5645860867795813,
+              0.025708802675474488,
+              -0.11998558545168819
+            ],
+            [
+              -0.25943510025876476,
+              -0.41871515702160444,
+              -0.8702706740055635,
+              0.0597923063832031
+            ],
+            [
+              0.5021073796249287,
+              0.7112806533958956,
+              -0.49190244096862906,
+              0.9316958686571928
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "axis": "Z-up, lower bound z=0",
+          "cavity": null,
+          "coacd_attempts": [
+            {
+              "hulls": 48,
+              "log": "coacd_01.log",
+              "params": {
+                "decimate": true,
+                "max_ch_vertex": 128,
+                "max_convex_hull": 48,
+                "mcts_iterations": 60,
+                "mcts_max_depth": 3,
+                "mcts_nodes": 12,
+                "merge": true,
+                "preprocess_mode": "off",
+                "resolution": 1800,
+                "seed": 0,
+                "threshold": 0.03
+              },
+              "runtime_s": 20.208551466464996,
+              "threads": 4,
+              "timeout_s": 180,
+              "wall_s": 21.762154556810856
+            }
+          ],
+          "coacd_s": 20.208551466464996,
+          "collision_bounds_m": [
+            [
+              -0.10512533708562055,
+              -0.04595361535442439,
+              1.949762549906e-05
+            ],
+            [
+              0.10512749064065172,
+              0.04614382335406573,
+              0.04484809452640019
+            ]
+          ],
+          "color": {
+            "fraction_observed": 0.3429997982650797,
+            "interpolated_vertices": 13027,
+            "method": "mask + vertex z-buffer + facing/depth weighted RGB; hidden vertices filled by 10 neighbours in position/normal space",
+            "observed_vertices": 6801,
+            "per_view": [
+              {
+                "mask_fraction": 0.8118317530764575,
+                "visible_depth_MAE_m": 0.017459907396448152,
+                "visible_fraction": 0.24601573532378454
+              },
+              {
+                "mask_fraction": 0.8207080895703046,
+                "visible_depth_MAE_m": 0.01735958587825981,
+                "visible_fraction": 0.24884002420819043
+              },
+              {
+                "mask_fraction": 0.7717369376639096,
+                "visible_depth_MAE_m": 0.014433866072205573,
+                "visible_fraction": 0.2378959047811176
+              },
+              {
+                "mask_fraction": 0.7833871293120839,
+                "visible_depth_MAE_m": 0.016435042263122254,
+                "visible_fraction": 0.2411740972362316
+              },
+              {
+                "mask_fraction": 0.7520173492031471,
+                "visible_depth_MAE_m": 0.013285572066273614,
+                "visible_fraction": 0.21575549727657858
+              },
+              {
+                "mask_fraction": 0.8836493847084931,
+                "visible_depth_MAE_m": 0.01914832940344004,
+                "visible_fraction": 0.2609945531571515
+              }
+            ]
+          },
+          "dimensions_m": [
+            0.21026247908138668,
+            0.0922906171265876,
+            0.044848211713613924
+          ],
+          "dimensions_pre_adjust_m": [
+            0.21026967465877533,
+            0.09207502007484436,
+            0.04475906118750572
+          ],
+          "geometry_s": 0.5845678746700287,
+          "hull_count": 48,
+          "input_sha256": "0c9a784d802f062c8069d66c91089a28cbf1df0ddead809a2ab7f03e1e736389",
+          "is_container": false,
+          "name": "s050_t03",
+          "pose_method": "DA3 layout and automatic OBB ranking by opening, support area and plane alignment. Column vectors. Transform asset coordinates to reference camera in metres. Rigid gravity pre-settle after CoACD.",
+          "scale_m_per_DA3_unit": 0.892807970822688,
+          "scale_method": "median sparse sensor depth (m) / DA3 depth (reference frame); spread is diagnostic, not object size accuracy",
+          "scale_ratio_p10_p50_p90": [
+            0.8694249399567475,
+            0.892807970822688,
+            0.9060436640041252
+          ],
+          "scale_samples": 36,
+          "sum_hull_volume_m3": 0.0002576844821819207,
+          "support_adjustment": {
+            "R_adj": [
+              [
+                0.9999865608226096,
+                -0.0005446958577558716,
+                -0.005155723091081064
+              ],
+              [
+                -0.0005446958577558716,
+                0.9779232337785965,
+                -0.2089637579639947
+              ],
+              [
+                0.005155723091081064,
+                0.2089637579639947,
+                0.9779097946012061
+              ]
+            ],
+            "candidate_opening": false,
+            "max_hull_volume_rel_diff": 2.503828231718231e-15,
+            "offset2_m": [
+              -0.00013964822210062872,
+              -0.00464518044309091,
+              0.0014576350549633504
+            ],
+            "presettle": {
+              "com_m": [
+                -0.009056856500988695,
+                -0.00040080692887396654,
+                0.023692151637715902
+              ],
+              "damping_lin": 0.47804482347132926,
+              "damping_rot": 0.0021884030654721913,
+              "density": 1000.0,
+              "dof_damping_end": [
+                2.3902241175,
+                2.3902241175,
+                2.3902241175,
+                0.010942015325,
+                0.010942015325,
+                0.010942015325
+              ],
+              "dof_damping_start": [
+                0.4780448235,
+                0.4780448235,
+                0.4780448235,
+                0.002188403065,
+                0.002188403065,
+                0.002188403065
+              ],
+              "dt_s": 0.00025,
+              "duration_s": 2.0,
+              "duration_stage1_s": 1.0,
+              "duration_stage2_s": 1.0,
+              "final_lin_speed_m_s": 5.886145417201919e-11,
+              "friction": [
+                0.5,
+                0.001,
+                0.0001
+              ],
+              "kappa_stage1": 2.0,
+              "kappa_stage2": 10.0,
+              "last_window_rotation_deg": 2.4148365394514667e-06,
+              "mass_kg": 0.23902241173566463,
+              "settled_down_body": [
+                -0.005155723091081064,
+                -0.20896375796399466,
+                -0.9779097946012061
+              ],
+              "status": "adjusted",
+              "still_window_s": 0.25,
+              "support_adjust_deg": 12.065358649029934,
+              "theta_deg": 12.065358649029934
+            },
+            "source_sha256": {
+              "hull_000.obj": "5344dd3470b655c79f7bbe83e6654dc406d22d7e2950f9a1d415d3f4d03567ad",
+              "hull_001.obj": "11e82fc4baf736767e9cc23223bf44535edd34a0b6cf179e1f120d42914ac74e",
+              "hull_002.obj": "b9a78007da5ae75f9bf548da0e9af4fdf08a9419cc905ad5503782eeeb3ce60f",
+              "hull_003.obj": "ae17067c24512a430d7c5e8bad72fbb2f6eff1025d31628a39bd9dd24d03adf6",
+              "hull_004.obj": "7073ec2402f857401259dbb32be5c4afbc73615fe97ba7e911b5049d527a75da",
+              "hull_005.obj": "aabfe01816dc9d638aab823122ffdffe8596eae055b55ae20c2938674d90a17c",
+              "hull_006.obj": "d64202e360b103351f65bff6984d98a76917c03fdb96158900463c627e45a9b6",
+              "hull_007.obj": "762d84159af773585237d454ade730554c3a94a8ebf03117183681ae81488c97",
+              "hull_008.obj": "4316e3dcf6cc1146ee09362c510d496cab04dd55fa2771a447be2084814e089e",
+              "hull_009.obj": "279e859bfacdef2d353cc219582590f1f4daa1dccd32751d5c1f2962edbd7ab7",
+              "hull_010.obj": "1c5e9503f1f258ef5d234a2f41ad7bb93ce89c30f74e14040f07bd1bd44cb764",
+              "hull_011.obj": "bc135e24a152b390563227b6f8e6c471d224028dc3d864c966561a2063e99a76",
+              "hull_012.obj": "94aca6ca1dd10e8282c2b446e309463973912fd30feaf0470e02f5eb73b24bdc",
+              "hull_013.obj": "6becbd4a5037f8d759a35d8b3f03a3119440f6903ccc3d6ec9f59f9134a29dbd",
+              "hull_014.obj": "612df2165738aa4060c50c0d094dac411956bb06aeb22bd10e2c2ff800c2d95e",
+              "hull_015.obj": "80ba6ff2dc121e79644de89dcceb0d014b34536a5492eb6e7e9516566b18c025",
+              "hull_016.obj": "03b542da336c58708ebbfea13dec53de3903ec80343f3137d5540fbe857fa4fb",
+              "hull_017.obj": "d66cbbd5abc1d7efed9840dd89f887d9424abee1b79765a5df1591509e376e5c",
+              "hull_018.obj": "48980b18fd64565f88b624767d0fbce112a433d6c272053e0f8f05787ddf475f",
+              "hull_019.obj": "f34e81e48391cf0dc7ddcff36a43fe4fb0dd6323e36d6402d4d73c691ffe6780",
+              "hull_020.obj": "76c9079ac6638cd16b675566104726ce5c6cfc3c6901affcbaa186f7e07ab8a8",
+              "hull_021.obj": "9b0c7593d72648ce062a9d545b2cca3ffcc09ecf090c39bcae2ae81d0b2dd30a",
+              "hull_022.obj": "81d04d24c9eeb28a9aa29daf21435ae231b5cf8a2c75639379c31c216e4a549f",
+              "hull_023.obj": "ac9682aa0436030dbb2b4090e109b4a73a50fb04ccb3e0979d6b3e79d555b668",
+              "hull_024.obj": "97f46bfbd101b700893009f1cf97e6c7bd6daef0f808eab0f0fe7f14a88cedb4",
+              "hull_025.obj": "70dbdfed5b4f527f183b4b056a3832472288c02b9cede842c3c9b7d4b96a197d",
+              "hull_026.obj": "7073916154126a87fb0662898a076738749002689cda467697a87ba55b8e8cae",
+              "hull_027.obj": "52831c78f030c961b1107c12b62777102bf86c31ef028d65c442f02807dc0748",
+              "hull_028.obj": "079e874683af5d2bb55f00a0a9146960a82a2241eb551c365aa3920103c6e3d1",
+              "hull_029.obj": "a60ad7db076c11a3aa397c45029c6584ef8c8b6e5a3568c676cecbd8ae40a540",
+              "hull_030.obj": "4974bdd8ec6d685331f2f0bd15f07616bd6d2339867d0a8f5c74738fec89ae77",
+              "hull_031.obj": "25925a6c84a4fdfefe9b3a0453de752c226e75adaf7da4641bec25db32f2dbf6",
+              "hull_032.obj": "4141988c85c8a7bd7981769e0215d249a6e769f10d43d42edb72fb466de297e3",
+              "hull_033.obj": "6a483ddf993364d4f7b8878c030736b94a79a01e70ff3a33fc8f1a0b3117c8ed",
+              "hull_034.obj": "d08b5efe766f7ff3cfb9faef494dc65a4df9e579a2faaacc119a71d82db8bafd",
+              "hull_035.obj": "b951226a948a4c650e678d215b3f23884d78a069e38128142c78bc81b707ba70",
+              "hull_036.obj": "65e1818d0c12cb04ed7a648b97afe5690397bf6a7fab3dd143dd7d74f3ebd2a2",
+              "hull_037.obj": "42a3b693a73b5b97ee441829faa90eb34b5d91b30d8684b536429f600d4bc1a5",
+              "hull_038.obj": "7f25f2afd442b5f091fac053e3f43aa61d922aa192bd2cfcea10a6463a4d32b3",
+              "hull_039.obj": "1c3e30f324b88c7a2b438410c5cd1df5170d5191a0c6c09b499ae13066399f59",
+              "hull_040.obj": "4b231d71f0c76e177c8cc0080dd29cb027d59d12547bcfb3cafa3b5cef837427",
+              "hull_041.obj": "86ce239c59a8d02607b316297440ae01a0bd78ebf7a1a312eb7e8beefd91c1d8",
+              "hull_042.obj": "74d9c63d6fe499509e5016004af6819fdd70763c3baf42ccadc6522f1cd5ee49",
+              "hull_043.obj": "db887b981d8bde8f292e3a2c8b45cdbfe25053945929507152ad52b9a9ad0b7f",
+              "hull_044.obj": "81b4e3dd1066c313c932b2920993ccec108bbd0051ab53321699942a7fd88051",
+              "hull_045.obj": "b48611ac242fbebdc1ba5ff4d4727eb0210db93dd8434f11ab48323b2b1fcc97",
+              "hull_046.obj": "cfaabca40f67be070fb43b861d8c715c00693816451464074a08d5532469d590",
+              "hull_047.obj": "aa87747547e6422b1c1b06d1c5a16d5ee2e2974fbeab329d02a1dfb83b67b4d6",
+              "visual.ply": "353336abccf6e48bc15dcc40e4d635349c0d04539511a7905f87113acc9132fc"
+            },
+            "status": "adjusted",
+            "support_adjust_deg": 12.065358649029934,
+            "theta_deg": 12.065358649029934,
+            "volume_rel_diff": 1.1339963526982208e-16
+          },
+          "surface": {
+            "cleaned": {
+              "dimensions_m": [
+                0.2102696760655548,
+                0.09207502226697961,
+                0.044759061456948857
+              ],
+              "euler_number": -20,
+              "faces": 39696,
+              "vertices": 19828,
+              "volume_m3": 0.00023902241158434457,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "cleanup_candidate": {
+              "dimensions_m": [
+                0.2102696760655548,
+                0.09207502226697961,
+                0.044759061456948857
+              ],
+              "euler_number": -20,
+              "faces": 39696,
+              "vertices": 19828,
+              "volume_m3": 0.00023902241158434457,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "cleanup_fallback": null,
+            "cleanup_rejected_faces": 0,
+            "disconnected_count": 1,
+            "final": {
+              "dimensions_m": [
+                0.2102696760655548,
+                0.09207502226697961,
+                0.044759061456948857
+              ],
+              "euler_number": -20,
+              "faces": 39696,
+              "vertices": 19828,
+              "volume_m3": 0.00023902241158434457,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "largest_component_faces": 39696,
+            "largest_frac": 1.0,
+            "merged": {
+              "dimensions_m": [
+                0.2102696760655548,
+                0.09207502226697961,
+                0.044759061456948857
+              ],
+              "euler_number": -20,
+              "faces": 39696,
+              "vertices": 19828,
+              "volume_m3": 0.00023902241158434457,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "merged_protected": true,
+            "raw": {
+              "dimensions_m": [
+                0.2102696760655548,
+                0.09207502226697961,
+                0.044759061456948857
+              ],
+              "euler_number": -20,
+              "faces": 39696,
+              "vertices": 19828,
+              "volume_m3": 0.00023902241158434457,
+              "watertight": true,
+              "winding_consistent": true
+            },
+            "raw_protected": true,
+            "removed_bad_faces": 0,
+            "repair": {
+              "method": "dominant shell, triangle/quad boundary fill, winding correction",
+              "removed_component_faces": 0
+            },
+            "shift_m": [
+              0.0,
+              -5.551115123125783e-17,
+              0.0
+            ]
+          },
+          "total_s": 26.55758810043335,
+          "volume_m3": 0.0002390224117356646
+        },
+        "geometry_error": null,
+        "mode": "live_frozen",
+        "mujoco": {
+          "compiled": {
+            "com_m": [
+              -0.009039018417589,
+              -0.0006926457731639352,
+              0.02158070332046577
+            ],
+            "hull_count": 48,
+            "mass_kg": 0.26292465290923106,
+            "max_hull_error_m": 4.550912456556598e-09,
+            "mu_dynamic": 0.35,
+            "pass": true,
+            "principal_kg_m2": [
+              0.0001012987006166818,
+              0.00114126471214912,
+              0.001203621686009705
+            ]
+          },
+          "criteria": {
+            "contact_force_threshold_N": 1e-08,
+            "cube_bottom_above_rim_m": 0.05,
+            "cube_edge_m": 0.02,
+            "cube_mass_kg": 0.008,
+            "drop_rule": "In the moving container frame all eight corners cross within the aperture, remain within the aperture below the rim for the last 0.5 s, never go through the floor (1 mm tolerance), and never meet the table. Require actual force-bearing contact with a hull in the last 0.5 s. No tipping or table tunneling. Stable requires 3/3.",
+            "drop_tilt_limit_deg": 45.0,
+            "dt_s": 0.00025,
+            "duration_s": 2.0,
+            "final_speed_lt_m_s": 0.02,
+            "friction": "MuJoCo object priority 1, sliding coefficient = dynamic estimate. Static friction and restitution are USD parameters. No quantitative mapping of MuJoCo constraint damping to coefficient of restitution.",
+            "gravity_m_s2": -9.81,
+            "hull_tolerance_m": 2e-06,
+            "initial_clearance_m": 0.0002,
+            "max_cube_penetration_m": 0.001,
+            "max_rest_displacement_m": 0.01,
+            "max_rest_tilt_deg": 5.0,
+            "max_table_penetration_m": 0.001,
+            "offsets_m": [
+              0.0,
+              -0.01,
+              0.01
+            ],
+            "rest_rule": "Every time step must meet displacement, tilt and penetration limits. Require table support during final half second and final speed below limit.",
+            "tail_s": 0.5,
+            "usd": "Static USD load, composition, fields, references and geometry checks. This script simulates dynamics only in MuJoCo."
+          },
+          "drop_success": null,
+          "drops": [],
+          "elapsed_s": 1.9680091962218285,
+          "engine": "MuJoCo",
+          "object": "s050_t03",
+          "pass": true,
+          "pid": 37690,
+          "reason": "",
+          "rest": {
+            "displacement_m": 0.00020671609326781816,
+            "duration_s": 2.0000000000002514,
+            "final_speed_m_s": 1.9762864464714446e-13,
+            "gates": {
+              "displacement": true,
+              "no_table_support_in_tail": true,
+              "object_table_penetration": true,
+              "speed": true,
+              "tilt": true
+            },
+            "max_displacement_m": 0.000221094034049133,
+            "max_tilt_deg": 0.04059282585923353,
+            "min_z_m": -1.9861906183287843e-05,
+            "pass": true,
+            "penetration_m": 1.9861906183287843e-05,
+            "reason": "",
+            "samples": 8001,
+            "support_steps": 7975,
+            "table_contact_steps": 7975,
+            "tilt_deg": 0.04059282585923353,
+            "trace": "rest.csv"
+          },
+          "version": "4.2.0",
+          "xml_sha256": "ec922da312f74946ba727851c8e40f2e6a95eac323008f710759ee5dfc9a872a"
+        },
+        "mujoco_pass": true,
+        "open_vessel": false,
+        "physx": {
+          "criteria": {
+            "contact_offset_m": 0.0005,
+            "cube_bottom_above_rim_m": 0.05,
+            "cube_edge_m": 0.02,
+            "cube_mass_kg": 0.008,
+            "dt_s": 0.001,
+            "final_speed_lt_m_s": 0.02,
+            "free_bodies": true,
+            "initial_clearance_m": 0.001,
+            "last_s": 0.5,
+            "max_drop_tilt_deg": 45.0,
+            "max_floor_penetration_m": 0.001,
+            "max_rest_displacement_m": 0.01,
+            "max_rest_tilt_deg": 5.0,
+            "max_table_penetration_m": 0.001,
+            "offsets_m": [
+              0.0,
+              -0.01,
+              0.01
+            ],
+            "overrides": "In-memory scene, tabletop, initial pose, zero sleep threshold, contact reports and discrete contact offsets only. Input mass, inertia, geometry and materials are referenced from USD.",
+            "rest_offset_m": 0.0,
+            "rule": "Require observed fall, runtime body, convex count and mass agreement, positive table impulse, no table penetration beyond tolerance. All corners pass the aperture and remain inside for last 0.5 s. Positive contact impulse between cube and hull, no table touch or floor escape.",
+            "speed_method": "Last step difference of PhysX position divided by dt.",
+            "steps": 2000
+          },
+          "drop_success": null,
+          "drops": [],
+          "elapsed_s": 22.89051640033722,
+          "engine": "omni.physx, CPU forced",
+          "object": "s050_t03",
+          "pass": true,
+          "physx": "omni.physx-107.3.26",
+          "reason": "",
+          "rest": {
+            "displacement_m": 0.0012532454603322676,
+            "duration_s": 2.0,
+            "final_speed_m_s": 2.879956009996352e-06,
+            "gates": {
+              "displacement": true,
+              "no_fall": true,
+              "no_support": true,
+              "penetration": true,
+              "speed": true,
+              "tilt": true
+            },
+            "max_displacement_m": 0.0012532492502527503,
+            "max_tilt_deg": 0.997027616889509,
+            "min_z_m": -0.0009546579283070767,
+            "pass": true,
+            "reason": "",
+            "runtime": {
+              "mass_kg": 0.2629246413707733,
+              "numBoxShapes": 1,
+              "numConvexShapes": 48,
+              "numDynamicRigids": 1,
+              "numStaticRigids": 1,
+              "numTriMeshShapes": 0
+            },
+            "samples": 2000,
+            "support_steps": 1985,
+            "tilt_deg": 0.9954947703118455,
+            "trace": "physx_rest.csv"
+          },
+          "usd_sha256": "4a1b52d7a8197a42b09865da5dbd5a0245d1d932981eb4719d9004c9fc75e920"
+        },
+        "physx_pass": true,
+        "reason": " | ",
+        "stages": {
+          "collision": 0,
+          "export": 0,
+          "mujoco": 0,
+          "physx": 0,
+          "props_vlm": 0
+        }
+      },
+      "reconstruction": {
+        "canonical_mesh": "[RUNTIME_PATH]",
+        "crop": "[RUNTIME_PATH]",
+        "pose_exit": 0,
+        "reconstruction_exit": 0,
+        "round_dir": "[RUNTIME_PATH]",
+        "track": "s050_t03"
+      },
+      "round": 1,
+      "status": "complete",
+      "strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "seed": 0,
+          "view_index": 10
+        },
+        "rule_id": "primary"
+      },
+      "visual_gate": {
+        "defect_tags": [
+          "holes_or_floating_artifacts"
+        ],
+        "error": null,
+        "error_message": null,
+        "metrics": {
+          "crop_border_touch_ratio": 0.0,
+          "degenerate_mesh": false,
+          "extent_ratios": [
+            0.21286493892653774,
+            0.4378900736498595,
+            1.0
+          ],
+          "genus": null,
+          "geometry_score": 4,
+          "largest_component_frac": 0.9924992499249925,
+          "texture_resolution": [
+            [
+              1024,
+              1024
+            ]
+          ],
+          "texture_score": 4,
+          "texture_sharpness_laplacian": 177.33006286621094,
+          "uv_present": true,
+          "watertight": false
+        },
+        "mode": "local_vlm",
+        "model_path": "[RUNTIME_PATH]",
+        "parsed": {
+          "defect_tags": [],
+          "geometry_complete": true,
+          "geometry_score": 4,
+          "holes_or_floating_artifacts": false,
+          "missing_parts_or_handle": false,
+          "overall_pass": true,
+          "rationale": "Reconstructed views match reference RGB in silhouette, handle protrusion, battery recess, and surface graphics without squashing or missing parts.",
+          "squashed_or_flattened": false,
+          "texture_consistent": true,
+          "texture_score": 4
+        },
+        "pass": false,
+        "sheet_path": "vlm_gate_sheet.png",
+        "vlm_raw": "{\n\"geometry_complete\": true,\n\"geometry_score\": 4,\n\"squashed_or_flattened\": false,\n\"missing_parts_or_handle\": false,\n\"holes_or_floating_artifacts\": false,\n\"texture_consistent\": true,\n\"texture_score\": 4,\n\"overall_pass\": true,\n\"defect_tags\": [],\n\"rationale\": \"Reconstructed views match reference RGB in silhouette, handle protrusion, battery recess, and surface graphics without squashing or missing parts.\"\n}\n"
+      }
+    },
+    {
+      "metrics": {
+        "drop_pass_count": 0,
+        "dual_engine_pass": false,
+        "mujoco_pass": false,
+        "physx_pass": false,
+        "visual_gate_pass": false,
+        "visual_score_sum": 0
+      },
+      "physics": {
+        "drop_pass_count": 0,
+        "geometry_error": "Reconstruction or pose unavailable",
+        "mode": "live_frozen",
+        "mujoco_pass": false,
+        "physx_pass": false,
+        "stages": {}
+      },
+      "reconstruction": {
+        "crop": "[RUNTIME_PATH]",
+        "pose_exit": null,
+        "reconstruction_exit": 1,
+        "round_dir": "[RUNTIME_PATH]",
+        "track": "s050_t03"
+      },
+      "round": 2,
+      "status": "complete",
+      "strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "fallback": "multi_view",
+          "ranking": "quality_times_unoccluded",
+          "seed": 1,
+          "view_index": 8,
+          "view_selection_score": 2.4855932189875642
+        },
+        "rule_id": "R02_geometry_collapse_or_topology_retry"
+      },
+      "visual_gate": {
+        "defect_tags": [
+          "geometry_incomplete"
+        ],
+        "error": "Reconstruction or pose failed; no VLM judgment is available",
+        "metrics": {},
+        "mode": "not_executed",
+        "pass": false
+      }
+    }
+  ],
+  "status": "complete",
+  "verification_mode": "live_frozen"
+}

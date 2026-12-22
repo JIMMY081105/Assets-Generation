@@ -1,0 +1,61 @@
+[
+  {
+    "figure": "panorama_35_assets.jpg",
+    "size": [
+      2200,
+      1791
+    ],
+    "bytes": 1138472,
+    "quality": 94,
+    "sha256": "d6dd17afee0a59129ca94c474123986ce94eb55fc2958609ddebe8f56a7c4b99",
+    "source": "panorama_all_35_assets.png",
+    "source_sha256": "981d901b1e2fa2e8666fcc946442266bc133ef721decff2139b5cc440d6c93ee",
+    "operation": "Neutral header/footer; all asset panels retained; Lanczos resize."
+  },
+  {
+    "figure": "franka_closed_loop_showcase.jpg",
+    "size": [
+      2240,
+      1390
+    ],
+    "bytes": 673071,
+    "quality": 94,
+    "sha256": "e922a59fdd350c6e8d991c6ff5a07806b2680d739d3751c1ea5e2cde378982c5",
+    "sources": [
+      {
+        "file": "ycbv_mug_rim_grasp_02_lifted.jpg",
+        "sha256": "7ee975c90d812254d0d76cdf7a898ffec5543350fc0aafa273ada737bc19dee1"
+      },
+      {
+        "file": "ycbv_mustard_pick_place_02_lifted.jpg",
+        "sha256": "6c9b782b2aa3eb0be44026fbdaf540c756412ae99beb150d98db2d4e570c9ca5"
+      },
+      {
+        "file": "hb_cobalt_tool_pick_place_02_lifted.jpg",
+        "sha256": "336461ae41ba4a27bcc3d978fedcf9d4738954c990286ea5f286688c674fb651"
+      },
+      {
+        "file": "ycbv_jello_into_tyol_mug_03_placed.jpg",
+        "sha256": "cf071da5810923b18aa245a4e1267d9d6d6cf53c379112c912e6c08c130c0810"
+      }
+    ],
+    "operation": "2x2 montage of unaltered simulation keyframes; resize and heading only."
+  },
+  {
+    "figure": "dual_engine_drop_proof.jpg",
+    "size": [
+      1800,
+      2160
+    ],
+    "bytes": 904598,
+    "quality": 94,
+    "sha256": "55443c4bc64458eb5abdba9a213b6ff1cddb1349c5ddaaf7895e1620320ba205",
+    "source": "dual_engine_containers_highlight.mp4",
+    "source_sha256": "cd6b2468817ca003163a2f1fec4cb30322279836431aac7849504261095fb361",
+    "timestamps_s": [
+      13.6,
+      27.0
+    ],
+    "operation": "Two extracted verdict frames; no trajectory or overlay changes."
+  }
+]

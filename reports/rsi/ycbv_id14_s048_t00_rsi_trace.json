@@ -1,0 +1,272 @@
+{
+  "episode_id": "040276be19eb418d9bc95e606bb97f06",
+  "final_selection": {
+    "artifact_directory": "round1",
+    "metrics": {
+      "drop_pass_count": 0,
+      "dual_engine_pass": false,
+      "mujoco_pass": false,
+      "physx_pass": false,
+      "visual_gate_pass": false,
+      "visual_score_sum": 0
+    },
+    "ranking": [
+      false,
+      false,
+      0,
+      false,
+      0
+    ],
+    "round": 1
+  },
+  "frozen_policy": {
+    "coacd": {
+      "max_hulls": 48,
+      "seed": 0,
+      "threshold": 0.03,
+      "timeout_s": 180
+    },
+    "downstream_thresholds": "unchanged",
+    "false_carve_fraction_max": 0,
+    "force_hollowing": false,
+    "support_adjust": "unchanged"
+  },
+  "memory_committed": false,
+  "reflections": [
+    {
+      "defect_tags": [
+        "dual_engine_unverified",
+        "geometry_incomplete"
+      ],
+      "needs_retry": true,
+      "severity": "moderate",
+      "summary": "Observed diagnostics require retrieval.",
+      "telemetry": {
+        "drop_pass_count": 0,
+        "open_vessel": false,
+        "primary_view_index": 10,
+        "rest_pass": false,
+        "used_view_indices": [
+          10
+        ],
+        "views": [
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.25748230329093136,
+            "quality": 2.433129384803174,
+            "sharpness": 1307.850310783675,
+            "view_index": 0
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.27435020112230146,
+            "quality": 2.385764405121988,
+            "sharpness": 2396.5668299224235,
+            "view_index": 2
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.26589621275371267,
+            "quality": 2.3744378659005405,
+            "sharpness": 1066.3585076944628,
+            "view_index": 4
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.20385317724052268,
+            "quality": 2.3763525615073218,
+            "sharpness": 1086.940541465085,
+            "view_index": 6
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.21464801601894998,
+            "quality": 2.3702269809485847,
+            "sharpness": 1120.574064687176,
+            "view_index": 8
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.24060846076530784,
+            "quality": 2.446365473609915,
+            "sharpness": 1322.2440198402617,
+            "view_index": 10
+          }
+        ]
+      },
+      "trigger_stage": "L1"
+    },
+    {
+      "defect_tags": [
+        "dual_engine_unverified",
+        "geometry_incomplete"
+      ],
+      "needs_retry": true,
+      "severity": "moderate",
+      "summary": "Observed diagnostics require retrieval.",
+      "telemetry": {
+        "drop_pass_count": 0,
+        "open_vessel": false,
+        "primary_view_index": 0,
+        "rest_pass": false,
+        "used_view_indices": [
+          10,
+          0
+        ],
+        "views": [
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.25748230329093136,
+            "quality": 2.433129384803174,
+            "sharpness": 1307.850310783675,
+            "view_index": 0
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.27435020112230146,
+            "quality": 2.385764405121988,
+            "sharpness": 2396.5668299224235,
+            "view_index": 2
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.26589621275371267,
+            "quality": 2.3744378659005405,
+            "sharpness": 1066.3585076944628,
+            "view_index": 4
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.20385317724052268,
+            "quality": 2.3763525615073218,
+            "sharpness": 1086.940541465085,
+            "view_index": 6
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.21464801601894998,
+            "quality": 2.3702269809485847,
+            "sharpness": 1120.574064687176,
+            "view_index": 8
+          },
+          {
+            "border_touch_ratio": 0.0,
+            "opening_visibility": 0.24060846076530784,
+            "quality": 2.446365473609915,
+            "sharpness": 1322.2440198402617,
+            "view_index": 10
+          }
+        ]
+      },
+      "trigger_stage": "L1"
+    }
+  ],
+  "retrieved_rules": [
+    {
+      "action_type": "reconstruct",
+      "params": {
+        "fallback": "multi_view",
+        "ranking": "quality_times_unoccluded",
+        "seed": 1,
+        "view_index": 0,
+        "view_selection_score": 2.433129384803174
+      },
+      "rule_id": "R02_geometry_collapse_or_topology_retry"
+    }
+  ],
+  "rounds": [
+    {
+      "metrics": {
+        "drop_pass_count": 0,
+        "dual_engine_pass": false,
+        "mujoco_pass": false,
+        "physx_pass": false,
+        "visual_gate_pass": false,
+        "visual_score_sum": 0
+      },
+      "physics": {
+        "drop_pass_count": 0,
+        "geometry_error": "Reconstruction or pose unavailable",
+        "mode": "live_frozen",
+        "mujoco_pass": false,
+        "physx_pass": false,
+        "stages": {}
+      },
+      "reconstruction": {
+        "crop": "[RUNTIME_PATH]",
+        "pose_exit": null,
+        "reconstruction_exit": 1,
+        "round_dir": "[RUNTIME_PATH]",
+        "track": "s048_t00"
+      },
+      "round": 1,
+      "status": "complete",
+      "strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "seed": 0,
+          "view_index": 10
+        },
+        "rule_id": "primary"
+      },
+      "visual_gate": {
+        "defect_tags": [
+          "geometry_incomplete"
+        ],
+        "error": "Reconstruction or pose failed; no VLM judgment is available",
+        "metrics": {},
+        "mode": "not_executed",
+        "pass": false
+      }
+    },
+    {
+      "metrics": {
+        "drop_pass_count": 0,
+        "dual_engine_pass": false,
+        "mujoco_pass": false,
+        "physx_pass": false,
+        "visual_gate_pass": false,
+        "visual_score_sum": 0
+      },
+      "physics": {
+        "drop_pass_count": 0,
+        "geometry_error": "Reconstruction or pose unavailable",
+        "mode": "live_frozen",
+        "mujoco_pass": false,
+        "physx_pass": false,
+        "stages": {}
+      },
+      "reconstruction": {
+        "crop": "[RUNTIME_PATH]",
+        "pose_exit": null,
+        "reconstruction_exit": 1,
+        "round_dir": "[RUNTIME_PATH]",
+        "track": "s048_t00"
+      },
+      "round": 2,
+      "status": "complete",
+      "strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "fallback": "multi_view",
+          "ranking": "quality_times_unoccluded",
+          "seed": 1,
+          "view_index": 0,
+          "view_selection_score": 2.433129384803174
+        },
+        "rule_id": "R02_geometry_collapse_or_topology_retry"
+      },
+      "visual_gate": {
+        "defect_tags": [
+          "geometry_incomplete"
+        ],
+        "error": "Reconstruction or pose failed; no VLM judgment is available",
+        "metrics": {},
+        "mode": "not_executed",
+        "pass": false
+      }
+    }
+  ],
+  "status": "complete",
+  "verification_mode": "live_frozen"
+}

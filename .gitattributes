@@ -1,3 +1,9 @@
 * text=auto eol=lf
 *.jpg binary
 *.png binary
+real2sim/frozen_gates/collision.py -text
+real2sim/frozen_gates/support_adjust.py -text
+real2sim/frozen_gates/b_orientation.py -text
+real2sim/frozen_gates/sim.py -text
+real2sim/frozen_gates/kit.py -text
+real2sim/frozen_gates/score.py -text

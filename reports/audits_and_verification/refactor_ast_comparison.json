@@ -1,0 +1,23 @@
+{
+  "baseline_commit": "f568d44",
+  "scope": "Top-level functions/classes in stages and principal evaluation modules; imports excluded, all other AST nodes compared exactly. This is structural evidence, not end-to-end GPU equivalence.",
+  "equal": 224,
+  "total": 227,
+  "differences": [
+    {
+      "module": "real2sim/stages/l2_physics_p6.py",
+      "definition": "verify_child",
+      "equal_excluding_import_nodes": false
+    },
+    {
+      "module": "real2sim/stages/l2_physics_p7.py",
+      "definition": "verify_child",
+      "equal_excluding_import_nodes": false
+    },
+    {
+      "module": "real2sim/eval/audit.py",
+      "definition": "mass_audit",
+      "equal_excluding_import_nodes": false
+    }
+  ]
+}

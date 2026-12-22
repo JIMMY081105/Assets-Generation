@@ -1,0 +1,101 @@
+{
+  "source_sha256": "179035d85cf82e62a351076c9adc4dfbedc414abca40789492d5d106ae0428d9",
+  "solid_carve_audit": {
+    "total_tracks_audited_across_6_runs": 376,
+    "total_carves_applied": 0,
+    "total_solid_false_carves": 0,
+    "pass": true
+  },
+  "runs": {
+    "6a_only_ycbv": {
+      "run_id": "6a_only_ycbv_20261222T000934Z",
+      "containers_total": 2,
+      "containers_dual_3_of_3": [],
+      "tracks_audited": 61,
+      "depth_carve_applied": [],
+      "solid_false_carves": [],
+      "depth_carve_reasons": {
+        "already_open": 1,
+        "no_accepted_recess": 39,
+        "no_free_space": 14,
+        "not_closed": 7
+      }
+    },
+    "6a_only_tyol": {
+      "run_id": "6a_only_tyol_20261222T005727Z",
+      "containers_total": 9,
+      "containers_dual_3_of_3": [
+        7,
+        19
+      ],
+      "tracks_audited": 77,
+      "depth_carve_applied": [],
+      "solid_false_carves": [],
+      "depth_carve_reasons": {
+        "no_free_space": 20,
+        "no_accepted_recess": 49,
+        "not_closed": 8
+      }
+    },
+    "6a_only_hb": {
+      "run_id": "6a_only_hb_20261222T023006Z",
+      "containers_total": 2,
+      "containers_dual_3_of_3": [],
+      "tracks_audited": 50,
+      "depth_carve_applied": [],
+      "solid_false_carves": [],
+      "depth_carve_reasons": {
+        "no_free_space": 16,
+        "no_accepted_recess": 26,
+        "not_closed": 6,
+        "extent_limit": 1,
+        "already_open": 1
+      }
+    },
+    "6ab_combined_ycbv": {
+      "run_id": "6ab_combined_ycbv_20261222T040055Z",
+      "containers_total": 2,
+      "containers_dual_3_of_3": [],
+      "tracks_audited": 61,
+      "depth_carve_applied": [],
+      "solid_false_carves": [],
+      "depth_carve_reasons": {
+        "already_open": 1,
+        "no_accepted_recess": 27,
+        "no_free_space": 32,
+        "not_closed": 1
+      }
+    },
+    "6ab_combined_tyol": {
+      "run_id": "6ab_combined_tyol_20261222T060007Z",
+      "containers_total": 9,
+      "containers_dual_3_of_3": [
+        7,
+        19
+      ],
+      "tracks_audited": 77,
+      "depth_carve_applied": [],
+      "solid_false_carves": [],
+      "depth_carve_reasons": {
+        "no_free_space": 70,
+        "already_open": 4,
+        "no_accepted_recess": 3
+      }
+    },
+    "6ab_combined_hb": {
+      "run_id": "6ab_combined_hb_20261222T071428Z",
+      "containers_total": 2,
+      "containers_dual_3_of_3": [],
+      "tracks_audited": 50,
+      "depth_carve_applied": [],
+      "solid_false_carves": [],
+      "depth_carve_reasons": {
+        "no_free_space": 45,
+        "extent_limit": 1,
+        "already_open": 1,
+        "no_accepted_recess": 2,
+        "not_closed": 1
+      }
+    }
+  }
+}

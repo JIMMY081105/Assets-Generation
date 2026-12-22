@@ -19,3 +19,7 @@ logs/
 *.safetensors
 .DS_Store
 Thumbs.db
+.pytest_cache/
+*.egg-info/
+build/
+dist/

@@ -1,0 +1,13 @@
+{
+  "hits": 0,
+  "findings": [],
+  "checked": {
+    "worktree_files": 139,
+    "index_blobs": 139,
+    "diffs": 2,
+    "history_blobs": 80
+  },
+  "total_bytes_including_git": 10535644,
+  "status": "PASS",
+  "limitations": "Regex policy cannot prove absence of arbitrary unknown secrets or text rendered in image pixels; figures require visual review."
+}

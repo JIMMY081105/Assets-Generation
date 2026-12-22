@@ -15,7 +15,7 @@ import sys
 import zlib
 
 MAX_FILE_BYTES = 5_000_000
-MAX_REPO_BYTES = 25_000_000
+MAX_REPO_BYTES = 20_000_000
 
 
 def policy():
@@ -144,7 +144,7 @@ def audit(root):
                 scan(rel, p.read_bytes())
                 checked['worktree_files'] += 1
     if total >= MAX_REPO_BYTES:
-        hit('.', 'repository_at_least_25_MB')
+        hit('.', 'repository_at_least_20_MB')
     if not (root / '.git').is_dir():
         raise RuntimeError('A standalone Git clone is required')
     scan('git-local-config', git('config', '--local', '--list'))

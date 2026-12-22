@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "real2sim-assets"
+version = "0.7.0"
+description = "Real-to-simulation assets with PBR reconstruction and frozen physics gates"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "JIMMY081105"}]
+dynamic = ["dependencies"]
+
+[project.scripts]
+real2sim-video = "real2sim.cli.run_single_video:main"
+real2sim-phase7 = "real2sim.cli.run_phase7_batch:main"
+
+[tool.setuptools.packages.find]
+include = ["real2sim", "real2sim.*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.package-data]
+"real2sim.frozen_gates" = ["*.json"]
+"real2sim.rsi" = ["*.json", "README.md"]

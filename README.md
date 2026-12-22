@@ -11,7 +11,7 @@
 
 **Release status:** sanitized Phase 6AB + Phase 7 (PBR UV + RSI) research release.
 All Phase 4–6AB benchmark results (`37/60 = 61.7%` single-run L3, `42` unique dual-engine
-verified assets), the full Track 1 **Recursive Self-Improvement (RSI)** suite (`rsi/`,
+verified assets), the full Track 1 **Recursive Self-Improvement (RSI)** suite (`real2sim/rsi/`,
 4,918-file historical failure distillation + `Qwen3.5-9B` visual gate + closed-loop
 memory), the Track 2 **Hunyuan3D 2.1 PBR UV export upgrade** (`UsdPreviewSurface +
 UsdUVTexture` and MuJoCo `<texture> + <material>`), and initial live A100 Phase 7
@@ -60,12 +60,16 @@ flowchart TD
     class P,R,Q,M active
 ```
 
-Green nodes mark the **Phase 7 PBR + RSI modules** (`src/pbr_reconstruct.py`,
-`src/pbr_export.py`, `src/props_p7.py`, `rsi/vlm_visual_gate.py`, `rsi/rsi_loop.py`),
+Green nodes mark the **Phase 7 PBR + RSI modules** (`real2sim/stages/l1_reconstruct_pbr.py`,
+`real2sim/stages/pbr_export.py`, `real2sim/stages/l2_physics_p7.py`, `real2sim/rsi/vlm_visual_gate.py`, `real2sim/rsi/rsi_loop.py`),
 upgrading upstream reconstruction from vertex-colored TripoSG to **Hunyuan3D 2.1**
 (`1024×1024` sRGB Base Color + linear Roughness + linear Metallic UV atlases) while
 keeping all six downstream physics & gate modules (`collision.py`, `support_adjust.py`,
-`b_orientation.py`, `sim.py`, `kit.py`, `score.py`) **100% byte-identical**.
+`b_orientation.py`, `sim.py`, `kit.py`, `score.py`) byte-locked to the sanitized
+public release baseline (`f568d44`: four files byte-identical to the internal
+cluster originals; `collision.py` adds spaces around `@` and `kit.py` replaces
+a private default fallback path with `./envs/isaacsim`, with zero physics or
+threshold changes — see [baseline record](reports/audits_and_verification/frozen_baseline_conflict.json)).
 CoACD remains fixed at **0.03 / 48 hulls / 180 s / seed 0**. The
 physical gate requires resting displacement ≤10 mm, tilt ≤5°, penetration
 ≤1 mm and final speed <20 mm/s in **both** engines. Open containers must retain
@@ -171,8 +175,8 @@ On the locked 10-object A/B roster, **3 objects completed** and object #4 was in
 |---:|---|---|---|---|---|---|
 | 1 | `ycbv_id15_s050_t03` | Power Drill | `110.5 cc` · `121.6 g` (`86.4%` APE) · 23 hulls · flattened stick | **`239.0 cc`** · **`262.9 g` (`70.6%` APE, `-15.8 pp`)** · **48 hulls** · **`1024×1024` PBR UV** | **PASS → PASS** (MuJoCo + PhysX) | `Qwen3.5-9B` `4/5` geom + `4/5` tex; R2 (`R02` view-8/seed-1) rejected on topology → R1 safely retained (0 false memory write-back) |
 | 2 | `ycbv_id03_s049_t01` | Domino Sugar Box | `233.1 cc` · `174.8 g` (`66.0%` APE) · `29.1 mm` squashed | **`608.7 cc`** · **`388.0 g` (`24.5%` APE, `-41.5 pp`)** · `41.3 mm` crisp box · **`1024×1024` PBR UV** | **PASS → PASS** (MuJoCo + PhysX) | **Round 1 full PASS** (`watertight`, `genus=0`, `Qwen3.5-9B` `4/5 + 4/5`, Laplacian sharpness `600.6`) |
-| 3 | `ycbv_id14_s048_t00` | Red Mug (Container) | `112.4 cc` · `106.8 g` (`9.5%` APE) · MuJoCo 3/3, PhysX 1/3 | Reconstructed raw PBR & maps, rejected pre-pose (`non-watertight` after quadric decimation) | FAIL (pre-pose) | Diagnosed `fast_simplification` thin-wall pinch → general `pymeshlab` topology-preserving fallback (`preservetopology=True`) implemented in `src/pbr_reconstruct.py` |
-| 4–10 | `ycbv_id08/01/02/05/11`, `tyol_id07`, `hb_id04` | 7 Remaining Targets | All 7 Phase 6A baselines rendered & verified | **Pending next GPU window** (container preempted mid-object #4) | Pending | Inputs, baselines, `pbr_reconstruct.py --serve` & topology fix staged for immediate resume |
+| 3 | `ycbv_id14_s048_t00` | Red Mug (Container) | `112.4 cc` · `106.8 g` (`9.5%` APE) · MuJoCo 3/3, PhysX 1/3 | Reconstructed raw PBR & maps, rejected pre-pose (`non-watertight` after quadric decimation) | FAIL (pre-pose) | Diagnosed `fast_simplification` thin-wall pinch → general `pymeshlab` topology-preserving fallback (`preservetopology=True`) implemented in `real2sim/stages/l1_reconstruct_pbr.py` |
+| 4–10 | `ycbv_id08/01/02/05/11`, `tyol_id07`, `hb_id04` | 7 Remaining Targets | All 7 Phase 6A baselines rendered & verified | **Pending next GPU window** (container preempted mid-object #4) | Pending | Inputs, baselines, `python -B -m real2sim.stages.l1_reconstruct_pbr --serve` & topology fix staged for immediate resume |
 
 **Verified Live A/B Visual Comparisons (RTX 4060 ModernGL PBR Studio Renderer, Shared Camera):**
 
@@ -224,8 +228,8 @@ capture; the manipulation rendering itself uses studio lighting.
 ## Quick start
 
 ```bash
-python -m pip install -r requirements.txt
-python src/run_single_video.py --video_mp4 ./examples/clip.mp4 --depth_png ./examples/depth.png --out_dir ../single_video_run
+python -B -m pip install -e .
+python -B -m real2sim.cli.run_single_video --video_mp4 ./examples/clip.mp4 --depth_png ./examples/depth.png --out_dir ../single_video_run
 ```
 
 Supply your own RGB video and aligned uint16 frame-0 depth. There are no bundled
@@ -239,48 +243,102 @@ was checked locally for staging/reporting, not rerun through GPU inference.
 Recompute and validate the publication evidence without models or a GPU:
 
 ```bash
-python scripts/eval_ablation_summary.py --check-readme
-python scripts/sanitize_audit.py --root . --fail-on-hit
+python -B scripts/eval_ablation_summary.py --check-readme
+python -B scripts/sanitize_audit.py --root . --fail-on-hit
 ```
 
 **RSI offline verification, visual gate, and Phase 7 PBR export commands:**
 
 ```bash
 # 1. Verify RSI distillation schema, redline neutrality (0 category/ID rules), and 27 offline tests
-python rsi/test_rsi_offline.py
+python -B -m unittest tests.test_rsi_offline -v
 
 # 2. Verify all 6 frozen downstream physics/gate modules remain byte-identical
-python src/verify_frozen_core.py
+python -B -m real2sim.frozen_gates.verify_frozen_core
 
 # 3. Run standalone headless 4-view visual gate (use --mock-vlm offline, or local Qwen3.5-9B on GPU)
-python rsi/vlm_visual_gate.py <mesh.glb> --crop <crop.png> --out-dir ./visual_gate_out --mock-vlm
+python -B -m real2sim.rsi.vlm_visual_gate <mesh.glb> --crop <crop.png> --out-dir ./visual_gate_out --mock-vlm
 
 # 4. Run Phase 7 PBR + RSI 10-object batch (requires GPU + Hunyuan3D-2.1 + local Qwen3.5 + Isaac Sim)
-python src/run_phase7_10obj.py
+python -B -m real2sim.cli.run_phase7_batch
 ```
 
-See [`rsi/README.md`](rsi/README.md) for the exact `RSIEngine` callback contract, Beta(1,1) posterior memory write-back rules, and category-free redline policy.
+See [`real2sim/rsi/README.md`](real2sim/rsi/README.md) for the exact `RSIEngine` callback contract, Beta(1,1) posterior memory write-back rules, and category-free redline policy.
 
 ## Repository structure
 
 ```text
-src/                    Sanitized Phase 6AB core + Phase 7 PBR (pbr_reconstruct, pbr_export, geom_p7, props_p7) + run_single_video.py
-rsi/                    Historical failure distiller, headless 4-view renderer, Qwen3.5 visual gate, RSI closed-loop engine & experience_memory.json
-configs/                Protocol, target rosters, runtime template and core lock
-scripts/                Zero-leakage sanitizer, ablation verifier, and RTX 4060 ModernGL PBR comparison renderer
-docs/evidence/          Per-target scores, masses, telemetry, Phase 7 10-object JSON summary and source hashes
-docs/figures/           35-asset panorama, dual-engine 3/3 drop proof, Franka closed-loop showcase & Phase 7 PBR A/B plates
+real2sim/
+  cli/                  Single-video CLI, Phase 7 batch, dispatcher and workers
+  stages/               L0 detection/staging, Phase 6/7 geometry and physics, PBR export
+  frozen_gates/         Six locked physics/gate files and strict SHA-256 verifier
+  rsi/                  Distillation, four-view renderer, visual gate and RSI memory
+  eval/                 Independent audits, mass/scoring tools and comparison renderer
+configs/                Runtime lock, target rosters, protocol and deployment template
+reports/                Categorized current Markdown reports and JSON receipts
+past/reports/           Historical executive reports and phase logs
+scripts/                Refactor verifier, publication audit and benchmark validator
+tests/                  27 RSI offline tests and a real reconstruction render fixture
+docs/evidence/          Validated target-level evidence retained for table reproducibility
+docs/figures/           Compressed publication figures (less than 5 MB total)
+pyproject.toml          real2sim-assets package and CLI entry points
 setup.sh, start.sh      Configurable Linux launch environment
-requirements.txt        CPU geometry/report dependencies
-LICENSE                 MIT, project code
 ```
 
-The sanitizer scans all worktree files (including ignored files), index blobs,
-staged and unstaged diffs, local Git configuration and historical file blobs.
-It fails on policy hits, unreadable Git state, bytecode/cache artifacts, files
-over 5 MB and a total clone size ≥25 MB. Image metadata is scanned; image pixels
-require visual review. Regex checks are a publication gate, not a mathematical
-guarantee that arbitrary undisclosed secrets cannot exist.
+Use package commands (`python -B -m real2sim...`) from an editable checkout.
+The frozen-gate adapter exposes the legacy intra-gate imports and binds simulation
+workspace paths without editing a frozen file or any physics threshold. Runtime
+snapshots use the same modular layout. `configs/core_lock.json` locks all staged
+runtime files; `scripts/update_runtime_lock.py` regenerates this separate lock
+only after reviewed edits and never updates the six-gate baseline.
+
+Current reports mix narrative and machine-readable evidence by purpose:
+
+| Category | Contents |
+|---|---|
+| [executive](reports/README.md) | Phase 7 final report, showcase index, aggregate and final audit receipts |
+| [benchmarks_and_ablations](reports/benchmarks_and_ablations/DIV1_FINAL_REPORT.md) | Phase 6 ablations, scored targets, mass errors and accepted-asset union |
+| [audits_and_verification](reports/audits_and_verification/CEO_AUDIT_LOG.md) | Audit logs, verification receipts, frozen hashes and copy provenance |
+| [visual_and_manipulation](reports/visual_and_manipulation/REPORT_2C_franka_grasp.md) | Single-video smoke, render alignment, grasp telemetry and figure provenance |
+| [rsi](reports/rsi/RSI_TRACK1_REPORT.md) | Historical distillation, category-free rules and three sanitized live traces |
+| [past/reports](past/reports/README.md) | Phase 1–5B narratives and receipts, plus the historical Phase 6 planning bridge |
+
+See the [current report index](reports/README.md) for every file. Reports are
+sanitized copies; their historical assertions are preserved and are not new
+experiment runs. Where narrative counts disagree, the validated target records
+and benchmark tables above take precedence.
+
+## Asset and media distribution
+
+Large assets and media are distributed in the [RCS-Assets dataset](https://huggingface.co/datasets/Jimmyi/RCS-Assets)
+(reorganized under `current/` and `past/` at commit `34b3c66`, verified with 319 audited files and zero privacy hits):
+
+| Collection | Assets | Pictures | Videos | Reports |
+|---|---|---|---|---|
+| Current | [assets](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/current/assets) | [pictures](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/current/pictures) | [videos](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/current/videos) | [reports](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/current/reports) |
+| Past | [assets](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/past/assets) | [pictures](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/past/pictures) | [videos](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/past/videos) | [reports](https://huggingface.co/datasets/Jimmyi/RCS-Assets/tree/main/past/reports) |
+
+## Refactor acceptance
+
+```bash
+python -B scripts/verify_refactor.py
+```
+
+The verifier compiles without writing bytecode, imports every package module,
+checks both source locks, runs exactly 27 RSI tests, stages a BOP-free single video,
+checks read-only QC reporting, validates benchmark tables, and runs the full
+publication auditor. CLI smoke fixtures stay outside the source checkout and
+are removed afterwards. RSI history tests replay the published aggregate snapshot;
+raw-history recomputation requires separately supplied read-only run data.
+The real-mesh rasterizer fixture has explicit [provenance](tests/fixtures/provenance.json).
+GPU model inference and dual-engine physics are not rerun by this CPU verifier.
+
+The publication auditor scans all worktree files (including ignored files), index
+blobs, staged and unstaged diffs, local Git configuration and historical blobs.
+It fails on policy hits, unreadable state, bytecode, files over 5 MB and total
+clone size at least 20 MB including Git data. Image metadata is scanned; the six
+publication figures were also visually reviewed. Regex checks cannot prove the
+absence of arbitrary unknown secrets.
 
 ## Attribution and citation
 

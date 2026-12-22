@@ -1,0 +1,8 @@
+{
+  "source": "Phase 6A reconstructed HB target 04, scene 003, track 03; comparison baseline visual mesh",
+  "source_dataset": "BOP HB",
+  "generator": "TripoSG Phase 6A pipeline",
+  "sha256": "0e4774023cd183d13dee7463d250ce620492ce22e7e9799f56fd7cabbf8afccf",
+  "purpose": "Unmodified real reconstruction for offline rasterizer regression; no physics rerun",
+  "license": "Generated project output; source dataset terms remain applicable"
+}

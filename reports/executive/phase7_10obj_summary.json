@@ -1,0 +1,2544 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-22T20:15:02.909500+00:00",
+  "status": "PARTIAL",
+  "renderer": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2",
+    "msaa_samples": 8,
+    "shadow_resolution": 2048,
+    "uv_convention": "trimesh bottom-origin UV; PIL flipped once at upload",
+    "lighting": "GGX + Schlick / hemisphere approximation / ACES / sRGB"
+  },
+  "notes": [
+    "Missing evidence is null, never inferred PASS.",
+    "Physics values are supplied results; this renderer does not run physics.",
+    "Base-color textures decoded from sRGB; scalar maps sampled linearly.",
+    "Approximate ambient environment, not measured HDR IBL."
+  ],
+  "roster_order": [
+    "ycbv_id15_s050_t03",
+    "ycbv_id03_s049_t01",
+    "ycbv_id14_s048_t00",
+    "ycbv_id08_s058_t01",
+    "ycbv_id01_s048_t02",
+    "ycbv_id02_s050_t01",
+    "ycbv_id05_s050_t00",
+    "ycbv_id11_s052_t02",
+    "tyol_id07_s007_t00",
+    "hb_id04_s003_t03"
+  ],
+  "objects": [
+    {
+      "asset_id": "ycbv_id15_s050_t03",
+      "object_name": "Power Drill",
+      "dataset": "ycbv",
+      "gt_mass_g": 895.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          222.9771933120408,
+          60.1974811724528,
+          29.872028493149834
+        ],
+        "dimensions_lwh_mm": [
+          222.9771933120408,
+          60.1974811724528,
+          29.872028493149834
+        ],
+        "volume_cc": 110.54065500170094,
+        "volume_source": "physics.json",
+        "mass_g": 121.59472050187104,
+        "mass_ape_pct": 86.41399770928815,
+        "hull_count": 23,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.00022109073279149473,
+            "max_tilt_deg": 0.0038849901023934813,
+            "final_speed_m_s": 4.950419173022341e-12,
+            "penetration_m": 1.9815797529542867e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0010993037201528502,
+            "max_tilt_deg": 1.3352272397477207,
+            "final_speed_m_s": 1.0615041163714113e-05,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual_pbr.glb",
+        "dimensions_xyz_mm": [
+          210.2624475955963,
+          92.29064360260963,
+          44.84822211730921
+        ],
+        "dimensions_lwh_mm": [
+          210.2624475955963,
+          92.29064360260963,
+          44.84822211730921
+        ],
+        "volume_cc": 239.0224117356646,
+        "volume_source": "physics.json",
+        "mass_g": 262.92465290923104,
+        "mass_ape_pct": 70.62294380902446,
+        "hull_count": 48,
+        "watertight": false,
+        "watertight_raw_indices": false,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": true,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": true,
+            "base_color_resolution": [
+              1024,
+              1024
+            ],
+            "roughness_resolution": [
+              1024,
+              1024
+            ],
+            "metallic_resolution": [
+              1024,
+              1024
+            ],
+            "roughness_factor": 1.0,
+            "metallic_factor": 1.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.000221094034049133,
+            "max_tilt_deg": 0.04059282585923353,
+            "final_speed_m_s": 1.9762864464714446e-13,
+            "penetration_m": 1.9861906183287843e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0012532492502527503,
+            "max_tilt_deg": 0.997027616889509,
+            "final_speed_m_s": 2.879956009996352e-06,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": 2,
+          "retries": 1,
+          "rule_ids": [
+            "R02_geometry_collapse_or_topology_retry"
+          ],
+          "round1_defect_tags": [
+            "holes_or_floating_artifacts"
+          ],
+          "round2_status": "complete",
+          "round2_dual_engine_reported": false,
+          "round2_dual_engine_verified": false,
+          "round2_visual_pass": false,
+          "selected_round": 1,
+          "memory_writeback": false,
+          "status": "complete",
+          "verification_mode": "live_frozen",
+          "visual_gate_pass": false,
+          "visual_gate_scores": {
+            "geometry_score": 4.0,
+            "texture_score": 4.0,
+            "texture_sharpness_laplacian": 177.33006286621094
+          },
+          "visual_defect_tags": [
+            "holes_or_floating_artifacts"
+          ]
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            -0.13976515852124638,
+            -0.4721384766532645,
+            0.1824116896725076
+          ],
+          "target": [
+            0.0,
+            1.862645149230957e-09,
+            0.022424107501564206
+          ],
+          "radius_m": 0.12272709018487181,
+          "azimuth_deg": -106.49011147283005,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.3852964212944145,
+            0.30658720017579116,
+            0.1824116896725076
+          ],
+          "target": [
+            0.0,
+            1.862645149230957e-09,
+            0.022424107501564206
+          ],
+          "radius_m": 0.12272709018487181,
+          "azimuth_deg": 38.50988852716995,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id03_s049_t01",
+      "object_name": "Domino Sugar Box",
+      "dataset": "ycbv",
+      "gt_mass_g": 514.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          59.89844034406709,
+          201.95995622773313,
+          29.141653055430524
+        ],
+        "dimensions_lwh_mm": [
+          201.95995622773313,
+          59.89844034406709,
+          29.141653055430524
+        ],
+        "volume_cc": 233.11612544396178,
+        "volume_source": "physics.json",
+        "mass_g": 174.83709408297136,
+        "mass_ape_pct": 65.98500115117288,
+        "hull_count": 5,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0002201623468606691,
+            "max_tilt_deg": 0.051205394392814844,
+            "final_speed_m_s": 1.471776209027782e-11,
+            "penetration_m": 1.9831975526170633e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0011509784855586829,
+            "max_tilt_deg": 0.9721976278407352,
+            "final_speed_m_s": 2.448184048385952e-06,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual_pbr.glb",
+        "dimensions_xyz_mm": [
+          90.24370834231377,
+          183.7387979030609,
+          41.32117916157541
+        ],
+        "dimensions_lwh_mm": [
+          183.7387979030609,
+          90.24370834231377,
+          41.32117916157541
+        ],
+        "volume_cc": 608.6730924061832,
+        "volume_source": "physics.json",
+        "mass_g": 388.02909640894177,
+        "mass_ape_pct": 24.507957897093043,
+        "hull_count": 5,
+        "watertight": true,
+        "watertight_raw_indices": false,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": true,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": true,
+            "base_color_resolution": [
+              1024,
+              1024
+            ],
+            "roughness_resolution": [
+              1024,
+              1024
+            ],
+            "metallic_resolution": [
+              1024,
+              1024
+            ],
+            "roughness_factor": 1.0,
+            "metallic_factor": 1.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0002209353485319574,
+            "max_tilt_deg": 0.01168884027648404,
+            "final_speed_m_s": 1.4353901706989381e-13,
+            "penetration_m": 1.9828892366193845e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0010813359537161962,
+            "max_tilt_deg": 0.44884179318184625,
+            "final_speed_m_s": 2.1283637381603736e-06,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": 1,
+          "retries": 0,
+          "rule_ids": [],
+          "round1_defect_tags": [],
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": 1,
+          "memory_writeback": false,
+          "status": "complete",
+          "verification_mode": "live_frozen",
+          "visual_gate_pass": true,
+          "visual_gate_scores": {
+            "geometry_score": 4.0,
+            "texture_score": 4.0,
+            "texture_sharpness_laplacian": 600.6309814453125
+          },
+          "visual_defect_tags": []
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            0.12173475486289366,
+            -0.4346922841983475,
+            0.16733664537730283
+          ],
+          "target": [
+            -2.2681429982185364e-05,
+            0.0,
+            0.02066059038043022
+          ],
+          "radius_m": 0.11251576644447676,
+          "azimuth_deg": -74.35242506326813,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.14956871700310623,
+            0.425916269645835,
+            0.16733664537730283
+          ],
+          "target": [
+            -2.2681429982185364e-05,
+            0.0,
+            0.02066059038043022
+          ],
+          "radius_m": 0.11251576644447676,
+          "azimuth_deg": 70.64757493673187,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id14_s048_t00",
+      "object_name": "Red Mug [Container]",
+      "dataset": "ycbv",
+      "gt_mass_g": 118.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          82.72987927759007,
+          87.99951889463817,
+          86.0064312926207
+        ],
+        "dimensions_lwh_mm": [
+          87.99951889463817,
+          82.72987927759007,
+          86.0064312926207
+        ],
+        "volume_cc": 112.39875295892773,
+        "volume_source": "physics.json",
+        "mass_g": 106.77881531098134,
+        "mass_ape_pct": 9.50947855001581,
+        "hull_count": 48,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.00022038336269256367,
+            "max_tilt_deg": 0.04941430069106062,
+            "final_speed_m_s": 2.0710148568424384e-14,
+            "penetration_m": 1.983824212702996e-05
+          },
+          "drops": {
+            "tested": 3,
+            "passed": 3,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": true,
+            "results": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "physx": {
+          "reported_pass": false,
+          "pass_": false,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0010668226884214785,
+            "max_tilt_deg": 1.039762625976967,
+            "final_speed_m_s": 3.939754956565269e-05,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 3,
+            "passed": 1,
+            "failed": 2,
+            "unknown": 0,
+            "all_pass": false,
+            "results": [
+              false,
+              false,
+              true
+            ]
+          }
+        },
+        "dual_engine_pass": false,
+        "l3_rest_pass": true,
+        "dual_drop_pass": false,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": 2,
+          "retries": 1,
+          "rule_ids": [
+            "R02_geometry_collapse_or_topology_retry"
+          ],
+          "round1_defect_tags": [
+            "geometry_incomplete"
+          ],
+          "round2_status": "complete",
+          "round2_dual_engine_reported": false,
+          "round2_dual_engine_verified": false,
+          "round2_visual_pass": false,
+          "selected_round": 1,
+          "memory_writeback": false,
+          "status": "complete",
+          "verification_mode": "live_frozen",
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            0.0030163897707910854,
+            -0.29742893724876085,
+            0.1396487052468904
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.04300321564631035
+          ],
+          "radius_m": 0.07413712712714307,
+          "azimuth_deg": -89.4189520358217,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.1681273480477072,
+            0.2453696520734008,
+            0.1396487052468904
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.04300321564631035
+          ],
+          "radius_m": 0.07413712712714307,
+          "azimuth_deg": 55.581047964178296,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id08_s058_t01",
+      "object_name": "Jell-O Gelatin Box",
+      "dataset": "ycbv",
+      "gt_mass_g": 97.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          84.33769941330368,
+          29.978308513931804,
+          73.9566082900434
+        ],
+        "dimensions_lwh_mm": [
+          84.33769941330368,
+          29.978308513931804,
+          73.9566082900434
+        ],
+        "volume_cc": 152.5988798280123,
+        "volume_source": "physics.json",
+        "mass_g": 97.28178589035781,
+        "mass_ape_pct": 0.2905009178946494,
+        "hull_count": 16,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.00022072196068610532,
+            "max_tilt_deg": 0.14667489538082457,
+            "final_speed_m_s": 1.1707081417998536e-12,
+            "penetration_m": 1.9892651697377038e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0012258733081636952,
+            "max_tilt_deg": 1.2426207617193494,
+            "final_speed_m_s": 4.144293740125717e-05,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            -0.1156207960999045,
+            -0.20219442820223213,
+            0.11265792244482542
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0369783041450217
+          ],
+          "radius_m": 0.058054126540350595,
+          "azimuth_deg": -119.76220753433624,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.21068497106583123,
+            0.09931061501064803,
+            0.11265792244482542
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.0369783041450217
+          ],
+          "radius_m": 0.058054126540350595,
+          "azimuth_deg": 25.23779246566376,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id01_s048_t02",
+      "object_name": "Master Chef Coffee Can",
+      "dataset": "ycbv",
+      "gt_mass_g": 414.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          102.03376177932702,
+          101.11267994482223,
+          112.85428439984997
+        ],
+        "dimensions_lwh_mm": [
+          102.03376177932702,
+          101.11267994482223,
+          112.85428439984997
+        ],
+        "volume_cc": 816.6751568372777,
+        "volume_source": "physics.json",
+        "mass_g": 777.0626734603743,
+        "mass_ape_pct": 87.69629793728848,
+        "hull_count": 12,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.00022025334926434968,
+            "max_tilt_deg": 0.00763450973521022,
+            "final_speed_m_s": 1.6327021982733428e-13,
+            "penetration_m": 1.9833885803767916e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0010157611959176805,
+            "max_tilt_deg": 0.06652697419947201,
+            "final_speed_m_s": 5.206251464550825e-07,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            0.034252583240363406,
+            -0.36485251363228466,
+            0.17549617872564865
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.056427142199924986
+          ],
+          "radius_m": 0.09133831629697738,
+          "azimuth_deg": -84.6367558014661,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.18121273097940477,
+            0.31851615703668834,
+            0.17549617872564865
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.056427142199924986
+          ],
+          "radius_m": 0.09133831629697738,
+          "azimuth_deg": 60.363244198533906,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id02_s050_t01",
+      "object_name": "Cheez-It Cracker Box",
+      "dataset": "ycbv",
+      "gt_mass_g": 411.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          60.2166996698332,
+          238.90942855542434,
+          130.5435946507905
+        ],
+        "dimensions_lwh_mm": [
+          238.90942855542434,
+          60.2166996698332,
+          130.5435946507905
+        ],
+        "volume_cc": 1517.3627841709094,
+        "volume_source": "physics.json",
+        "mass_g": 1062.1539489196366,
+        "mass_ape_pct": 158.43161774200405,
+        "hull_count": 17,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0002200908013678875,
+            "max_tilt_deg": 0.03955015516389856,
+            "final_speed_m_s": 2.5625591435732055e-12,
+            "penetration_m": 1.9839960361580635e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.0010319958633108403,
+            "max_tilt_deg": 0.3380316529310238,
+            "final_speed_m_s": 7.714006360885417e-05,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            0.17607446339246638,
+            -0.5309056813823827,
+            0.24701290987374733
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.06527179732539526
+          ],
+          "radius_m": 0.13941430708158703,
+          "azimuth_deg": -71.65193753254165,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.16028323213080486,
+            0.5358846374740924,
+            0.24701290987374733
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.06527179732539526
+          ],
+          "radius_m": 0.13941430708158703,
+          "azimuth_deg": 73.34806246745835,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id05_s050_t00",
+      "object_name": "Mustard Bottle",
+      "dataset": "ycbv",
+      "gt_mass_g": 603.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          62.62211042187854,
+          98.06338738077041,
+          183.67512682594173
+        ],
+        "dimensions_lwh_mm": [
+          98.06338738077041,
+          62.62211042187854,
+          183.67512682594173
+        ],
+        "volume_cc": 656.891033137241,
+        "volume_source": "physics.json",
+        "mass_g": 558.3573781666548,
+        "mass_ape_pct": 7.403419872859897,
+        "hull_count": 10,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.000220521754553131,
+            "max_tilt_deg": 0.012158856642231273,
+            "final_speed_m_s": 5.0407235992856217e-14,
+            "penetration_m": 1.988684393709631e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.001097064062195018,
+            "max_tilt_deg": 0.42949788426980545,
+            "final_speed_m_s": 2.1253768389881318e-06,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            0.06504886162549797,
+            -0.4312896315424499,
+            0.23355697971968217
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.09183756341297086
+          ],
+          "radius_m": 0.10871350982376428,
+          "azimuth_deg": -81.42306269995116,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.19409266191607577,
+            0.3906022775984893,
+            0.23355697971968217
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.09183756341297086
+          ],
+          "radius_m": 0.10871350982376428,
+          "azimuth_deg": 63.57693730004884,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "ycbv_id11_s052_t02",
+      "object_name": "Blue Pitcher Base",
+      "dataset": "ycbv",
+      "gt_mass_g": 178.0,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          166.48398117606337,
+          134.27873996338326,
+          232.62886673747215
+        ],
+        "dimensions_lwh_mm": [
+          166.48398117606337,
+          134.27873996338326,
+          232.62886673747215
+        ],
+        "volume_cc": 2068.702480654281,
+        "volume_source": "physics.json",
+        "mass_g": 179.43254157988702,
+        "mass_ape_pct": 0.8047986403859637,
+        "hull_count": 48,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.00022022932041471192,
+            "max_tilt_deg": 0.07052134079249392,
+            "final_speed_m_s": 3.507841749811405e-12,
+            "penetration_m": 1.982222139518992e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.001100234710368404,
+            "max_tilt_deg": 0.6804174976914035,
+            "final_speed_m_s": 1.931792917912038e-05,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            -0.3072216422489651,
+            -0.5545152457063495,
+            0.32229207065539534
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.11631443336873608
+          ],
+          "radius_m": 0.15800623851128973,
+          "azimuth_deg": -118.98804952000664,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.5697181148326337,
+            0.27801720237869126,
+            0.32229207065539534
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.11631443336873608
+          ],
+          "radius_m": 0.15800623851128973,
+          "azimuth_deg": 26.01195047999336,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "tyol_id07_s007_t00",
+      "object_name": "Dark-Light Cup [Container]",
+      "dataset": "tyol",
+      "gt_mass_g": null,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          68.55815623956354,
+          79.66649532908205,
+          81.27537268459118
+        ],
+        "dimensions_lwh_mm": [
+          79.66649532908205,
+          68.55815623956354,
+          81.27537268459118
+        ],
+        "volume_cc": 70.23231289952375,
+        "volume_source": "physics.json",
+        "mass_g": 70.23231289952373,
+        "mass_ape_pct": null,
+        "hull_count": 48,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.00022004857776894315,
+            "max_tilt_deg": 0.1605115190165317,
+            "final_speed_m_s": 5.010455287596664e-12,
+            "penetration_m": 1.985197558661065e-05
+          },
+          "drops": {
+            "tested": 3,
+            "passed": 3,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": true,
+            "results": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "physx": {
+          "reported_pass": true,
+          "pass_": true,
+          "rest_pass": true,
+          "rest_metrics": {
+            "max_displacement_m": 0.001049643605674149,
+            "max_tilt_deg": 0.27302813537085324,
+            "final_speed_m_s": 1.348409078602703e-05,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 3,
+            "passed": 3,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": true,
+            "results": [
+              true,
+              true,
+              true
+            ]
+          }
+        },
+        "dual_engine_pass": true,
+        "l3_rest_pass": true,
+        "dual_drop_pass": true,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            0.1980661917448118,
+            -0.1783468982606088,
+            0.12723828400228768
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.04063768634229559
+          ],
+          "radius_m": 0.06643165184986417,
+          "azimuth_deg": -42.00116591128895,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            -0.05995074753371544,
+            0.25969932672539076,
+            0.12723828400228768
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.04063768634229559
+          ],
+          "radius_m": 0.06643165184986417,
+          "azimuth_deg": 102.99883408871105,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    },
+    {
+      "asset_id": "hb_id04_s003_t03",
+      "object_name": "Cow Toy",
+      "dataset": "hb",
+      "gt_mass_g": null,
+      "p6a": {
+        "available": true,
+        "complete": true,
+        "missing": [],
+        "issues": [],
+        "mesh_source": "visual.ply",
+        "dimensions_xyz_mm": [
+          135.42711734771729,
+          53.38164046406746,
+          72.64381647109985
+        ],
+        "dimensions_lwh_mm": [
+          135.42711734771729,
+          53.38164046406746,
+          72.64381647109985
+        ],
+        "volume_cc": 138.5547277790875,
+        "volume_source": "physics.json",
+        "mass_g": 138.5547277790875,
+        "mass_ape_pct": null,
+        "hull_count": 48,
+        "watertight": true,
+        "watertight_raw_indices": true,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [
+          {
+            "primitive": 0,
+            "has_uv": false,
+            "base_color_resolution": null,
+            "roughness_resolution": null,
+            "metallic_resolution": null,
+            "roughness_factor": 0.7,
+            "metallic_factor": 0.0
+          }
+        ],
+        "mujoco": {
+          "reported_pass": false,
+          "pass_": false,
+          "rest_pass": false,
+          "rest_metrics": {
+            "max_displacement_m": 0.01997394740834871,
+            "max_tilt_deg": 85.51048819390141,
+            "final_speed_m_s": 4.692953046686668e-12,
+            "penetration_m": 9.675301248944848e-05
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": false,
+          "pass_": false,
+          "rest_pass": false,
+          "rest_metrics": {
+            "max_displacement_m": 0.019411996969316402,
+            "max_tilt_deg": 86.0434686679826,
+            "final_speed_m_s": 8.33000234328132e-06,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": false,
+        "l3_rest_pass": false,
+        "dual_drop_pass": null,
+        "audit_pass": true,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "p7": {
+        "available": false,
+        "complete": false,
+        "missing": [
+          "visual_pbr.glb",
+          "geometry.json",
+          "physics.json",
+          "tests.json",
+          "physx.json",
+          "audit.json",
+          "hulls/*.obj",
+          "rsi_trace.json",
+          "visual_gate.json",
+          "UV base-color texture"
+        ],
+        "issues": [],
+        "mesh_source": null,
+        "dimensions_xyz_mm": null,
+        "dimensions_lwh_mm": null,
+        "volume_cc": null,
+        "volume_source": null,
+        "mass_g": null,
+        "mass_ape_pct": null,
+        "hull_count": null,
+        "watertight": null,
+        "watertight_raw_indices": null,
+        "watertight_method": "position-welded topology (trimesh merge_vertices default precision)",
+        "uv_texture_present": false,
+        "textures": [],
+        "mujoco": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "physx": {
+          "reported_pass": null,
+          "pass_": null,
+          "rest_pass": null,
+          "rest_metrics": {
+            "max_displacement_m": null,
+            "max_tilt_deg": null,
+            "final_speed_m_s": null,
+            "penetration_m": null
+          },
+          "drops": {
+            "tested": 0,
+            "passed": 0,
+            "failed": 0,
+            "unknown": 0,
+            "all_pass": null,
+            "results": []
+          }
+        },
+        "dual_engine_pass": null,
+        "l3_rest_pass": null,
+        "dual_drop_pass": null,
+        "audit_pass": null,
+        "rsi": {
+          "rounds_run": null,
+          "retries": null,
+          "rule_ids": [],
+          "round1_defect_tags": null,
+          "round2_status": null,
+          "round2_dual_engine_reported": null,
+          "round2_dual_engine_verified": null,
+          "round2_visual_pass": null,
+          "selected_round": null,
+          "memory_writeback": null,
+          "status": null,
+          "verification_mode": null,
+          "visual_gate_pass": null,
+          "visual_gate_scores": {
+            "geometry_score": null,
+            "texture_score": null,
+            "texture_sharpness_laplacian": null
+          },
+          "visual_defect_tags": null
+        }
+      },
+      "camera": {
+        "source": "asset_to_first_camera_m optical axis",
+        "front": {
+          "eye": [
+            -0.01683264118276236,
+            -0.3259234455361754,
+            0.1423619937076105
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.03632190823554993
+          ],
+          "radius_m": 0.08134375778637563,
+          "azimuth_deg": -92.9564708978818,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "back": {
+          "eye": [
+            0.20073050084953664,
+            0.2573260503486852,
+            0.1423619937076105
+          ],
+          "target": [
+            0.0,
+            0.0,
+            0.03632190823554993
+          ],
+          "radius_m": 0.08134375778637563,
+          "azimuth_deg": 52.0435291021182,
+          "elevation_deg": 18.0,
+          "fov_y_deg": 32.0
+        },
+        "shared_for_both_phases": true
+      }
+    }
+  ],
+  "aggregate": {
+    "p6a": {
+      "l3_rest_pass": {
+        "passed": 9,
+        "tested": 10,
+        "total": 10,
+        "unknown": 0,
+        "pass_rate_observed": 0.9,
+        "pass_rate_all": 0.9
+      },
+      "dual_engine_pass": {
+        "passed": 8,
+        "tested": 10,
+        "total": 10,
+        "unknown": 0,
+        "pass_rate_observed": 0.8,
+        "pass_rate_all": 0.8
+      },
+      "dual_drop_pass": {
+        "passed": 1,
+        "tested": 2,
+        "total": 10,
+        "unknown": 8,
+        "pass_rate_observed": 0.5,
+        "pass_rate_all": 0.1
+      },
+      "audit_pass": {
+        "passed": 10,
+        "tested": 10,
+        "total": 10,
+        "unknown": 0,
+        "pass_rate_observed": 1.0,
+        "pass_rate_all": 1.0
+      },
+      "watertight": {
+        "passed": 10,
+        "tested": 10,
+        "total": 10,
+        "unknown": 0,
+        "pass_rate_observed": 1.0,
+        "pass_rate_all": 1.0
+      },
+      "rsi_retries": 0,
+      "rsi_memory_writebacks": 0
+    },
+    "p7": {
+      "l3_rest_pass": {
+        "passed": 2,
+        "tested": 2,
+        "total": 10,
+        "unknown": 8,
+        "pass_rate_observed": 1.0,
+        "pass_rate_all": 0.2
+      },
+      "dual_engine_pass": {
+        "passed": 2,
+        "tested": 2,
+        "total": 10,
+        "unknown": 8,
+        "pass_rate_observed": 1.0,
+        "pass_rate_all": 0.2
+      },
+      "dual_drop_pass": {
+        "passed": 0,
+        "tested": 0,
+        "total": 10,
+        "unknown": 10,
+        "pass_rate_observed": null,
+        "pass_rate_all": 0.0
+      },
+      "audit_pass": {
+        "passed": 2,
+        "tested": 2,
+        "total": 10,
+        "unknown": 8,
+        "pass_rate_observed": 1.0,
+        "pass_rate_all": 0.2
+      },
+      "watertight": {
+        "passed": 1,
+        "tested": 2,
+        "total": 10,
+        "unknown": 8,
+        "pass_rate_observed": 0.5,
+        "pass_rate_all": 0.1
+      },
+      "rsi_retries": 2,
+      "rsi_memory_writebacks": 0
+    },
+    "paired_mass_mape": {
+      "n": 2,
+      "asset_ids": [
+        "ycbv_id15_s050_t03",
+        "ycbv_id03_s049_t01"
+      ],
+      "p6a_pct": 76.19949943023052,
+      "p7_pct": 47.56545085305875
+    }
+  },
+  "synthetic_asset_ids": [],
+  "packaging": {
+    "jpeg_plate_quality": 92,
+    "jpeg_overview_quality": 90,
+    "zip_limit_bytes_exclusive": 25000000
+  }
+}

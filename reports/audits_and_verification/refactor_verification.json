@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "checks": {
+    "syntax": {
+      "status": "PASS",
+      "details": {
+        "compiled_files": 50,
+        "bytecode_written": false
+      }
+    },
+    "frozen_gates": {
+      "status": "PASS",
+      "details": {
+        "verified": 6,
+        "tamper_negative_control": "PASS"
+      }
+    },
+    "imports": {
+      "status": "PASS",
+      "details": {
+        "imported_modules": 44
+      }
+    },
+    "runtime_lock": {
+      "status": "PASS",
+      "details": {
+        "files": 53,
+        "code_id": "0954b78917162bd893f82d112d21639b8480501f0e3a0845b04c9dbc81a7ab70"
+      }
+    },
+    "rsi_offline": {
+      "status": "PASS",
+      "details": {
+        "tests": 27,
+        "failures": 0,
+        "snapshot_replay_is_not_raw_history_rerun": true
+      }
+    },
+    "single_video_cli": {
+      "status": "PASS",
+      "details": {
+        "frames": 11,
+        "bop_gt_free": true,
+        "source_read_only": true,
+        "gpu_executed": false
+      }
+    },
+    "benchmarks": {
+      "status": "PASS",
+      "details": {
+        "result": "PASS: 320 target records, mass arithmetic, 42-asset union, 376-track audit and 5 manipulation trials validated."
+      }
+    },
+    "layout": {
+      "status": "PASS",
+      "details": {
+        "figure_bytes": 3767374,
+        "legacy_trees": 0
+      }
+    },
+    "sanitization": {
+      "status": "PASS",
+      "details": {
+        "hits": 0,
+        "findings": [],
+        "checked": {
+          "worktree_files": 139,
+          "index_blobs": 139,
+          "diffs": 2,
+          "history_blobs": 80
+        },
+        "total_bytes_including_git": 10535857,
+        "status": "PASS",
+        "limitations": "Regex policy cannot prove absence of arbitrary unknown secrets or text rendered in image pixels; figures require visual review."
+      }
+    }
+  }
+}

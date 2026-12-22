@@ -1,0 +1,39 @@
+{
+  "attempts": [
+    {
+      "exit_code": 1,
+      "source_files": 12,
+      "source_byte_unchanged": true,
+      "source": "Historical A100 single-video smoke snapshot",
+      "gpu_executed": false,
+      "error_type": "FileNotFoundError",
+      "limitation": "Summary-only smoke snapshot lacks objects and scenes required to regenerate reports."
+    },
+    {
+      "exit_code": 0,
+      "source_files": 1566,
+      "file_size_and_mtime_unchanged": true,
+      "json_content_hashes_unchanged": true,
+      "source": "Historical Phase 5B YCB-V run",
+      "gpu_executed": false,
+      "summary_counts": {
+        "scenes_count": 8,
+        "total_tracks": 61,
+        "passed_tracks": 39,
+        "failed_tracks": 22,
+        "pass_rate_pct": 63.9,
+        "containers_detected": 1,
+        "containers_both_3_of_3": 1,
+        "l0_passed": 61,
+        "l1_passed": 48,
+        "l2_passed": 47,
+        "l3_passed": 39
+      },
+      "outputs": {
+        "QC_REPORT.md": true,
+        "QC_REPORT.html": true,
+        "qc_summary.json": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "audit_utc": "2026-12-21T22:01:00Z",
+  "[REDACTED_SECRET_PREFIX]staging_dir": "[LOCAL_PATH]",
+  "total_unique_assets": 35,
+  "by_dataset": {
+    "ycbv": 14,
+    "hb": 12,
+    "tyol": 9
+  },
+  "phase5b_single_run_total": 33,
+  "historical_union_supplement": 2,
+  "containers_3_of_3": [
+    "ycbv_id14_s048_t00",
+    "tyol_id19_s019_t00"
+  ],
+  "[REDACTED_SECRET_PREFIX]files_hashed": 108,
+  "[REDACTED_SECRET_PREFIX]sha256sums_sha256": "0129819b608a16e6e89ba5a63aa96cc1367b246bd48b19e9ee23dea043c33ea1",
+  "privacy_hits": 0,
+  "kabsch_checked_total": 73,
+  "kabsch_max_residual_m": 1.085243893897314e-15,
+  "volume_max_rel_drift": 4.4377211363364713e-16,
+  "runtime_modules_audited": [
+    "b_orientation.py",
+    "collision.py",
+    "detect.py",
+    "dispatch.py",
+    "geom.py",
+    "kit.py",
+    "prepare.py",
+    "props.py",
+    "sim.py",
+    "support_adjust.py",
+    "worker.py"
+  ],
+  "runtime_redline_hits": 0,
+  "frozen_core_modules_identical": true,
+  "ycb_mass_recompute": {
+    "phase4": {
+      "L2": {
+        "n": 17,
+        "ids": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "within20": 5,
+        "mape": 126.3699093611136,
+        "med": 46.512337592673916
+      },
+      "L3": {
+        "n": 13,
+        "ids": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          17
+        ],
+        "within20": 4,
+        "mape": 143.40944060421475,
+        "med": 48.21230855255572
+      }
+    },
+    "phase5a": {
+      "L2": {
+        "n": 17,
+        "ids": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "within20": 5,
+        "mape": 129.43118533714346,
+        "med": 46.512337592673916
+      },
+      "L3": {
+        "n": 14,
+        "ids": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          17,
+          19
+        ],
+        "within20": 4,
+        "mape": 149.52813824191918,
+        "med": 50.63412166562304
+      }
+    },
+    "phase5b": {
+      "L2": {
+        "n": 16,
+        "ids": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "within20": 4,
+        "mape": 53.90205615873418,
+        "med": 41.477524195677674
+      },
+      "L3": {
+        "n": 13,
+        "ids": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          17,
+          19
+        ],
+        "within20": 3,
+        "mape": 59.623082659276164,
+        "med": 48.361528256559396
+      }
+    }
+  },
+  "paired_5a_to_5b": {
+    "L2": {
+      "n": 16,
+      "5a_mape": 136.61599258411206,
+      "5b_mape": 53.90205615873418,
+      "delta_pp": -82.71393642537788,
+      "5a_med": 47.362323072614814,
+      "5b_med": 41.477524195677674
+    },
+    "L3": {
+      "n": 13,
+      "5a_mape": 159.91689738470947,
+      "5b_mape": 59.623082659276164,
+      "delta_pp": -100.29381472543331,
+      "5a_med": 53.055934778690364,
+      "5b_med": 48.361528256559396
+    }
+  },
+  "verdict": "ALL_CHECKS_PASS"
+}

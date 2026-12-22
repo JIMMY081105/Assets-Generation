@@ -1,0 +1,995 @@
+{
+  "counting_unit": "run/candidate; repeated candidates across phases are separate historical observations",
+  "limitations": [
+    "Diagnostic clusters overlap and include candidates outside locked evaluations.",
+    "No appearance support is inferred from low color coverage.",
+    "Historical evaluation summaries are used offline only; their overlap scores and reference labels never enter online rules.",
+    "Historical frequency is not a verified intervention success probability."
+  ],
+  "missing_sources": [],
+  "runs": [
+    {
+      "artifact_content_digests": {
+        "audit.json": "a4bb5133589ec2c662a5eaf98900dd52f026ca3b3462029f94c35b6d0715ac6b",
+        "failure_breakdown.csv": "8e6691828183dbe4553e6844e6aa2b9c35d56da7d9c4f4db00a23c6f56811a13",
+        "geometry.json": "80d2289c5f384f3615e4b182a9bb4f849af72661932459af6c1256262cb52f3c",
+        "l0.json": "85ae2a233ef41ed90266719ad070baa6972889a5baf71bb8fdc467733b451e00",
+        "physx.json": "003cb4c8264fa01f57fbae05bf12a810eabaee4d3c6773c885dc5df61cfc63a9",
+        "pose.json": "8dd4c5ec3a17b600421dba988133403af9e992d25636391c0fe56d3a740c9bd2",
+        "results.csv": "8e04a009331b019786d4c04b7aa5e4c185442b2054a40cb6dc24ebf44d44cebf",
+        "scored.json": "18953df6f1f63f1e0465f25e0950b39bc3c2cafda4970a810f501c39f97e1ad4",
+        "tests.json": "8692564f1ccde94723cc31981b07e3ec5725adbbe5d118617704a753573567a2",
+        "triposg.json": "21ec98445eca2c10fb9b9f8f260f89346f9c98bc5ef9b1de87c77c11bd36b540"
+      },
+      "available_artifact_counts": {
+        "audit.json": 51,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 51,
+        "l0.json": 62,
+        "physx.json": 51,
+        "pose.json": 62,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 51,
+        "triposg.json": 62
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 18,
+        "cavity_visibility_boundary": 0,
+        "drop_clearance_or_rim_failure": 1,
+        "rest_base_instability": 13,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 2
+      },
+      "candidate_instances": 62,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "ycbv",
+      "failed_export_audits": 0,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 1,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 1,
+        "L3_physx_rest": 3
+      },
+      "label": "phase4/ycbv/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 7,
+      "missing_artifact_types": [],
+      "phase": "phase4",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "7858134b2aa743d181708031e3e71fb5300427c6b53f755417bbabc572464464",
+        "failure_breakdown.csv": "b75ec96d2b146d9d17cc67bc74ac17c6c0541327508c4cb6bb713e23e73132d1",
+        "geometry.json": "25ff900924dcb911f1b756862c3f5a3bd6d857d1354ab35ec182ee1e60b8e3d7",
+        "l0.json": "d59e71f0023d71bea03d2aa4e392ad8b64740f3702ad4c42f6a4699c51c4f239",
+        "physx.json": "792dc2c979b64fa47fdad104a2d88330b5a90f76e00aac8fdcd099e89724c0e9",
+        "pose.json": "1a892568cdad7e615643d72e39c97ce97a41bee64f0e54bf036290d5da861e40",
+        "results.csv": "fc827dbde8fd362b64b1a1317cb7e6b6276bf438237b93d5163f63d93bd32b2e",
+        "scored.json": "2863a28dd03fb9b5b2ac0b1a7921ed2293c06edaa73347219814dbb93fec58b8",
+        "tests.json": "35dcece7a1343c833360750988283847af3af1ff418f0e61f9d7fc6cc5dc7a2a",
+        "triposg.json": "6bd44ce89caec93ba8afe928a7fd7bdad6294e133a79e37fff47b74f3d068c86"
+      },
+      "available_artifact_counts": {
+        "audit.json": 30,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 31,
+        "l0.json": 37,
+        "physx.json": 29,
+        "pose.json": 37,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 29,
+        "triposg.json": 37
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 7,
+        "cavity_visibility_boundary": 0,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 7,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 4
+      },
+      "candidate_instances": 37,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "tyol",
+      "failed_export_audits": 1,
+      "failure_counts_by_stage": {
+        "L0": 20,
+        "L1_coacd_cavity": 0,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 0,
+        "L3_physx_rest": 0
+      },
+      "label": "phase4/tyol/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 20,
+      "missing_artifact_types": [],
+      "phase": "phase4",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "64d3a5819c71c6f5dd4f0a50ddce84559d5d33a785b30159da9ee32777508294",
+        "failure_breakdown.csv": "231479b213df6f0a568bcc3ce2ebd5d1bdf847f22b9d1e049522321fba7d0aff",
+        "geometry.json": "4c9bc232297695164f315d5e7a5e6ce9124f407c846de43d1df61b1537f4b8ec",
+        "l0.json": "80decaf4865405e33da3f036fbbfa3aa0a66a035513ba9fbc6ab62c7bd9c0184",
+        "physx.json": "5ea86ec52c9fbe2c4ff03f91335ab80139a2e4780696abbd01a3fd25d1a74a76",
+        "pose.json": "b8692a1562526caf3c468e4363752f27cb0f1e51d40e81c5eb21abd214b5e30e",
+        "results.csv": "50b667a1d793b689f328350bc35e84935d60de3aa2490b343290f098366d0c72",
+        "scored.json": "8218c8520440e06bd17d585148344bcd514cd0601643bfacbb0e51b2a4078f6a",
+        "tests.json": "7b13beb64df1f7fe50cb37b6f5be3c45df68d50c1d1aa682fcc4b5924eb5a56e",
+        "triposg.json": "a6ebc03fedf3bb8c1afa3a9f75ac78db8123eb24bc70f006636ca18f423d1f8d"
+      },
+      "available_artifact_counts": {
+        "audit.json": 34,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 34,
+        "l0.json": 47,
+        "physx.json": 34,
+        "pose.json": 47,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 34,
+        "triposg.json": 47
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 16,
+        "cavity_visibility_boundary": 0,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 5,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 3
+      },
+      "candidate_instances": 47,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "hb",
+      "failed_export_audits": 0,
+      "failure_counts_by_stage": {
+        "L0": 10,
+        "L1_coacd_cavity": 0,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 1,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 1,
+        "L3_physx_rest": 0
+      },
+      "label": "phase4/hb/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 13,
+      "missing_artifact_types": [],
+      "phase": "phase4",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "f2be2a50a8bc1639120c2a0a94c23c265f3374351d34d9e6e504eb0c1ab993d1",
+        "failure_breakdown.csv": "d8e444123341ae0e02a0f6e8a286ae98974ad52f97ccd87d12de54014ecf2866",
+        "geometry.json": "c4eeccabd745fb6d8d646eebac24b60a2151ee1b468daf87e15d97d0f5ef2e96",
+        "l0.json": "89a4298402e68e561289397aff780f6e680e81632c4604654b37cbd88f46a53b",
+        "physx.json": "651626d0556db911836dba9850e4a38b8cb19ac61983f25f91c0b8861d5cca55",
+        "pose.json": "7bf2ff88e2c714b3f1b5eb33cf586557df3d4b54a3f86dba3682c46adfd55046",
+        "results.csv": "9c61f6ec5e35f2a9d6598ef7e44ff94f1d76a9b688073ee99153ff847fcef001",
+        "scored.json": "b031c9e85946f6fb5211601e3758a94f00eb4f0edec007620e5beb6227f09566",
+        "tests.json": "d0c80d47afacf3acaa32a0cc19253b3652300fdcddabec4aa8f7009ec65a4419",
+        "triposg.json": "47e39c205cae5b685037fd3922df38470cc0d002f5bba6d371543d34a6876757"
+      },
+      "available_artifact_counts": {
+        "audit.json": 49,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 49,
+        "l0.json": 61,
+        "physx.json": 49,
+        "pose.json": 61,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 49,
+        "triposg.json": 61
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 16,
+        "cavity_visibility_boundary": 0,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 9,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 1
+      },
+      "candidate_instances": 61,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "ycbv",
+      "failed_export_audits": 0,
+      "failure_counts_by_stage": {
+        "L0": 1,
+        "L1_coacd_cavity": 1,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 0,
+        "L3_physx_rest": 3
+      },
+      "label": "phase5a/ycbv/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 6,
+      "missing_artifact_types": [],
+      "phase": "phase5a",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "59a1ff1197bc840cb9a33f79e69069889d85f0f1e34aeb06002845858c04fb6d",
+        "failure_breakdown.csv": "f8d1d52e49f1a7b9d2679d44d227b1273f9ac0926e3764343e52335d6cefc9de",
+        "geometry.json": "6bd11ebc8e674ae9a945e4ff36071eef5003f1e43901a88e1ea3fbc024972acc",
+        "l0.json": "c80b71e477275b71ab24cd0d3c886662b125ac727eb5aae4baf1bbd51527760c",
+        "physx.json": "91162182770d017ca7d57fcd8cc88595d348923cbc08b3f16420c5dee205ab13",
+        "pose.json": "fa1899d38e31c5bed50ff82dcad344b917cb9a357755378278d080d82ef81762",
+        "results.csv": "8cd90ee9c488eb3f0a05cc9e83b954b6ff19f34e31d36be81b4a6b7338ec545d",
+        "scored.json": "e30b9382b97639a497f8428f82abcb991a0861924c66c0bd85adf04819eecac2",
+        "tests.json": "8df517aea1070608365286a0db89b7b6ef9e786884cc0d78926cf6adfbde07ce",
+        "triposg.json": "6a65618beccdc5e307ce22cc1061563cfb41f753b21c9155ec4458acb97db6d3"
+      },
+      "available_artifact_counts": {
+        "audit.json": 59,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 61,
+        "l0.json": 77,
+        "physx.json": 58,
+        "pose.json": 77,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 58,
+        "triposg.json": 77
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 17,
+        "cavity_visibility_boundary": 0,
+        "drop_clearance_or_rim_failure": 3,
+        "rest_base_instability": 17,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 5
+      },
+      "candidate_instances": 77,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "tyol",
+      "failed_export_audits": 1,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 5,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 3,
+        "L3_mujoco_rest": 0,
+        "L3_physx_rest": 2
+      },
+      "label": "phase5a/tyol/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 12,
+      "missing_artifact_types": [],
+      "phase": "phase5a",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "26ffdbc87bc2f7f649f3101877d6c1157b94828a8f99f73e23ce2ca217912449",
+        "failure_breakdown.csv": "ae4fc3b4105a8a13664fde6a14ff026af9bd37cd2c97a4dc1a2b860389bef4c0",
+        "geometry.json": "3fb8f0701cbdefa66931cf98d750d1bdbe4ca8a1326cb4ef3c71957322d6bdf7",
+        "l0.json": "6a3a45606409fd0019213ae39fe9d49a1a2a55a204eb136e03299f3bf25b3041",
+        "physx.json": "3a3b5371da842a024e1d41f076928ccf3b501acb11f9dcae67d610004aaab3c0",
+        "pose.json": "37a652654d119d03747ea0ae880bd6cf404824f8b13bde79600d11e501797073",
+        "results.csv": "86882260a06d0751a4b52e677c007475e3464ed12b706158c63326867f8b9162",
+        "scored.json": "2e583e56951a75d325d8e042842e0dcff6ab0cfd2f7f97e7a25740e71efce744",
+        "tests.json": "9df706529cd396f4a058453a6db628add1560fbd45d45ffa3f3ec44bfdd9d1bc",
+        "triposg.json": "d0f0d71a179d379ed975315efb53682c6e3cf3eda2a1f84e46476a679dd32f0d"
+      },
+      "available_artifact_counts": {
+        "audit.json": 33,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 33,
+        "l0.json": 50,
+        "physx.json": 32,
+        "pose.json": 50,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 32,
+        "triposg.json": 50
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 14,
+        "cavity_visibility_boundary": 0,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 8,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 4
+      },
+      "candidate_instances": 50,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "hb",
+      "failed_export_audits": 1,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 0,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 2,
+        "L2_vlm_physics": 1,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 3,
+        "L3_physx_rest": 0
+      },
+      "label": "phase5a/hb/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 9,
+      "missing_artifact_types": [],
+      "phase": "phase5a",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "82031c6dc40087d99c881dc5c9a3d7767f03888d064aa03a1947af0e304a6084",
+        "failure_breakdown.csv": "70c345bfda4a2bb9279f61af7e2da0d2967d81f7e8df7894a08e6e215372388a",
+        "geometry.json": "a92ac6a3900ba45e82fa81dcf1aa28bef47ffe27bd12639605e2345ca855725e",
+        "l0.json": "89a4298402e68e561289397aff780f6e680e81632c4604654b37cbd88f46a53b",
+        "physx.json": "b21e14ba6ae884ec636e2aee9b37e18089a8891b2dae6f0dd569a6b2a863bc6f",
+        "pose.json": "8ca795c8efe0fd973d2f15d9216490aea8af8eea197148a0589c5de27edbe623",
+        "results.csv": "c9506b23844ca815fbcc94063925e67fffda92930f9a50cc14ecdffd1ab74bda",
+        "scored.json": "e61a38731bb9ddc480988219f4aad3cf35c565ed9cd6262b0fbc2568352dd581",
+        "tests.json": "990b46e9e4a4033c87464d7fd1a9ed0de6e4052e605df3b1b2c188ce653ff180",
+        "triposg.json": "b8013cf456b63246aa5c265b2328a15864985e3cc08e4b82ffd48c705b8b82c6"
+      },
+      "available_artifact_counts": {
+        "audit.json": 47,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 48,
+        "l0.json": 61,
+        "physx.json": 47,
+        "pose.json": 61,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 47,
+        "triposg.json": 61
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 16,
+        "cavity_visibility_boundary": 52,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 8,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 1
+      },
+      "candidate_instances": 61,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "ycbv",
+      "failed_export_audits": 0,
+      "failure_counts_by_stage": {
+        "L0": 1,
+        "L1_coacd_cavity": 2,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 0,
+        "L3_physx_rest": 3
+      },
+      "label": "phase5b/ycbv/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 7,
+      "missing_artifact_types": [],
+      "phase": "phase5b",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "7f71e00275c369535751cb6a6a752f1778c00203278912bbf31ddac8bd5b4a77",
+        "failure_breakdown.csv": "f7328c5f20aac8bd95f5e25be7988bbb667067b50bf69a409733c5e0fa093373",
+        "geometry.json": "9d70fdd6b750054eac1e06b099a75296bd9fc856ad137d2dce21cd6283914b02",
+        "l0.json": "c80b71e477275b71ab24cd0d3c886662b125ac727eb5aae4baf1bbd51527760c",
+        "physx.json": "ef55e5034f3389a2fb5e5347faf829c8bc2b218b51bd028504ca7aee363a22f1",
+        "pose.json": "590142b3e2e5d365483158d97060d288cd57b05e1455cf251d5e17bfd20c70f8",
+        "results.csv": "0c80fc288a475576b7f03565c63e4e66df0e45ee7f80f821759eecf53b2937ae",
+        "scored.json": "1eea73222641ece3d2faf18fc239d4a28b895bf2878c5435b180d0a187b8edfb",
+        "tests.json": "b3ac131efbb5b916b067a1f475b16851499b44365592cdb53b2a4c1fb93271e2",
+        "triposg.json": "6a000d4c6bb881fabc0d709353dc0d69e854096f2272705b378cefd9e0354ca4"
+      },
+      "available_artifact_counts": {
+        "audit.json": 60,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 61,
+        "l0.json": 77,
+        "physx.json": 58,
+        "pose.json": 77,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 58,
+        "triposg.json": 77
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 17,
+        "cavity_visibility_boundary": 56,
+        "drop_clearance_or_rim_failure": 2,
+        "rest_base_instability": 17,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 5
+      },
+      "candidate_instances": 77,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "tyol",
+      "failed_export_audits": 2,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 5,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 2,
+        "L3_mujoco_rest": 0,
+        "L3_physx_rest": 2
+      },
+      "label": "phase5b/tyol/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 11,
+      "missing_artifact_types": [],
+      "phase": "phase5b",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "2899a92c73e9808e9ebda9990f2350f87ccbaf89b04b130102d82c1e4ab7ee63",
+        "failure_breakdown.csv": "ae4fc3b4105a8a13664fde6a14ff026af9bd37cd2c97a4dc1a2b860389bef4c0",
+        "geometry.json": "47cb8ccd794fa647b2dcd54144fbf49b2ee2157a19934eadd97e84298a3142af",
+        "l0.json": "6a3a45606409fd0019213ae39fe9d49a1a2a55a204eb136e03299f3bf25b3041",
+        "physx.json": "8f8dd9a94d902c5f3b9853bf860fb99f86c6dfb1fca391615429362a7ae34dcb",
+        "pose.json": "69a1d77e25c495ec56de78bd91a19cdf1e3a8635d930d5ffd0774d16c3946f23",
+        "results.csv": "a4cadbb73c2485deff2203d3a42bc16fc664d30c44ef174ce67d12178c4d2c95",
+        "scored.json": "da414a0c6070f963cba9892ce2ed34efc4db0168b5ad87d52d7ecc391b42ceda",
+        "tests.json": "faf7999ff31ff9f1fffba92f6292d1d087851c06521a078209ec0a2607b7e041",
+        "triposg.json": "ff48478586eb8e6c1851cae85d1f1e76f9e1043669a1a5aea6d303b1936d2527"
+      },
+      "available_artifact_counts": {
+        "audit.json": 33,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 33,
+        "l0.json": 50,
+        "physx.json": 30,
+        "pose.json": 50,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 30,
+        "triposg.json": 50
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 14,
+        "cavity_visibility_boundary": 34,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 8,
+        "scale_depth_underfit": 0,
+        "view_occlusion_or_border_truncation": 4
+      },
+      "candidate_instances": 50,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "hb",
+      "failed_export_audits": 3,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 0,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 2,
+        "L2_vlm_physics": 1,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 3,
+        "L3_physx_rest": 0
+      },
+      "label": "phase5b/hb/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 9,
+      "missing_artifact_types": [],
+      "phase": "phase5b",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "36e079ad168b7cb283eabd9df6d4e613e13b4db220426877183f030e5e60165f",
+        "failure_breakdown.csv": "321b65f12ed3eb3e5c98618882d32dcef2bdc804e8cebed722feb366ececd471",
+        "geometry.json": "10514d6fd25d7bda845ebad4b2301a04a83bca384a06c8ad27e15f26e040d991",
+        "physx.json": "2642db46abc7e04147c11fb3f5a09a32c306ecec0d42456d55a4003d5fa611e9",
+        "pose.json": "959c4856108810b99006d14c7f3ee1224f4160f752e501c0a9510ef69dce7aee",
+        "results.csv": "ee54a10e6f1697f04353a569fb2a3b7170bfd20b04a74de23f358dbfd642624d",
+        "scored.json": "b247ccc7adc493c4044674332715ecd92e19fc92aedcdf1f187693142a66a542",
+        "tests.json": "6e4b4395cb7f6a3be13f89fdb0ae09e96a9a351956ed5a1c236c1e6a4d0ad016"
+      },
+      "available_artifact_counts": {
+        "audit.json": 52,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 53,
+        "physx.json": 52,
+        "pose.json": 61,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 52
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 0,
+        "cavity_visibility_boundary": 53,
+        "drop_clearance_or_rim_failure": 1,
+        "rest_base_instability": 14,
+        "scale_depth_underfit": 22,
+        "view_occlusion_or_border_truncation": 0
+      },
+      "candidate_instances": 61,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "ycbv",
+      "failed_export_audits": 0,
+      "failure_counts_by_stage": {
+        "L0": 1,
+        "L1_coacd_cavity": 2,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 1,
+        "L3_mujoco_rest": 1,
+        "L3_physx_rest": 2
+      },
+      "label": "phase6a/ycbv/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 7,
+      "missing_artifact_types": [
+        "l0.json",
+        "triposg.json"
+      ],
+      "phase": "phase6a",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "ffa8336451c2df72bd28d4bcb15b6f5a35543745e38b71a651a906cfdd515ef7",
+        "failure_breakdown.csv": "124be0fc60774b409a677368ec15624f7558f288eb6ed6a6c56ec0f7df0a853d",
+        "geometry.json": "2fd53b277194d25d05db1806fe4f3d508feb604ab639f65bc5070f54e63d8cb1",
+        "physx.json": "da7f85c19d33445add98294cd35f35120dd8d5525d8e990132fff9ea2ea797d3",
+        "pose.json": "5a9d2cd5712990caaaf03e5d85506fc66c579e415276fc1c629613fa18f1df30",
+        "results.csv": "17ccf9be84d358c52a100b7a6cbf614d3c67c67c7c2704215d03a3db6c5e76bf",
+        "scored.json": "984e006878afdabd979eadbb1305b4bae6c74f4fe7e4c47ca83f82388aa35756",
+        "tests.json": "dbb6119086c18b972abf6d8c5f1cc0f5924f3625e3d6cc34d35a97292dd37275"
+      },
+      "available_artifact_counts": {
+        "audit.json": 75,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 75,
+        "physx.json": 74,
+        "pose.json": 77,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 74
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 1,
+        "cavity_visibility_boundary": 69,
+        "drop_clearance_or_rim_failure": 2,
+        "rest_base_instability": 16,
+        "scale_depth_underfit": 17,
+        "view_occlusion_or_border_truncation": 0
+      },
+      "candidate_instances": 77,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "tyol",
+      "failed_export_audits": 1,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 4,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 2,
+        "L3_mujoco_rest": 1,
+        "L3_physx_rest": 1
+      },
+      "label": "phase6a/tyol/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 10,
+      "missing_artifact_types": [
+        "l0.json",
+        "triposg.json"
+      ],
+      "phase": "phase6a",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "45e44ce07ca7443657d33f536b16c7fbe5428644753ff6c8254b1f951302cb88",
+        "failure_breakdown.csv": "7d1ca8e07b3b4a4fbd2d63132c77241124955911c60cc928d0f4ab9651b53ede",
+        "geometry.json": "1c621df5e8bed444165232060f0621a5ddf8fea329099612a32a933478eb5e9b",
+        "physx.json": "148e1f4aa0984868a93b7732ccda9d5746fd868b2b3b8d5b743f598ffc03570c",
+        "pose.json": "f9b7868c082176fc9d194c29fcc9febef9ade2680c41bdebfc6fd0707b07a149",
+        "results.csv": "c807f5d9e1f8faa6d2cd87d622267259a63c1da49549e6280f30e1478683975e",
+        "scored.json": "9a8e7a413ab2892d48094c2514b8630216205010fc0501268f0b9c1d1355c290",
+        "tests.json": "d8b1c4d4a35b3c051fe6f79c055cc79fcdf9b2aa0aaa49099042b5c5990ee2ee"
+      },
+      "available_artifact_counts": {
+        "audit.json": 44,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 44,
+        "physx.json": 42,
+        "pose.json": 50,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 42
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 3,
+        "cavity_visibility_boundary": 42,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 11,
+        "scale_depth_underfit": 7,
+        "view_occlusion_or_border_truncation": 0
+      },
+      "candidate_instances": 50,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "hb",
+      "failed_export_audits": 2,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 0,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 3,
+        "L3_physx_rest": 0
+      },
+      "label": "phase6a/hb/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 6,
+      "missing_artifact_types": [
+        "l0.json",
+        "triposg.json"
+      ],
+      "phase": "phase6a",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "5c61b91fe5dfef3bf9a421343d7d8de1e40711cd2a8b9e0768cc34ae1604ef95",
+        "failure_breakdown.csv": "321b65f12ed3eb3e5c98618882d32dcef2bdc804e8cebed722feb366ececd471",
+        "geometry.json": "0a9c686ca5d06f0c59c35b06021a4199f10b161935ac84cd384b6e3555de9172",
+        "physx.json": "524d6df2fed432411264222989b562dd5dcf02fe38ef76b130ca95fbdcd2e58a",
+        "pose.json": "ac597c22b4921278c369605b14ff58039fa5f06b4c39622f5ccd7fa35ecc7a19",
+        "results.csv": "55c71544e3dbbf1a518ffda65aa213d0b441109e12c9cea30e1b5ea62f391923",
+        "scored.json": "f6ff9f0ba56e1f380293aa1cde08f62eb940ac535d9a0c108966a54b33345441",
+        "tests.json": "221f15ab4f4fb37c2fc5ef4b8f99862b88f02f30a05559d22e706fc12c053f57"
+      },
+      "available_artifact_counts": {
+        "audit.json": 52,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 53,
+        "physx.json": 52,
+        "pose.json": 61,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 52
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 0,
+        "cavity_visibility_boundary": 59,
+        "drop_clearance_or_rim_failure": 1,
+        "rest_base_instability": 14,
+        "scale_depth_underfit": 22,
+        "view_occlusion_or_border_truncation": 0
+      },
+      "candidate_instances": 61,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "ycbv",
+      "failed_export_audits": 0,
+      "failure_counts_by_stage": {
+        "L0": 1,
+        "L1_coacd_cavity": 2,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 1,
+        "L3_mujoco_rest": 1,
+        "L3_physx_rest": 2
+      },
+      "label": "phase6ab/ycbv/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 7,
+      "missing_artifact_types": [
+        "l0.json",
+        "triposg.json"
+      ],
+      "phase": "phase6ab",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "df0d5e3f26c353cbbcb5acecb5f4b8c491f6dd8800eae49c932c2a93bd633477",
+        "failure_breakdown.csv": "124be0fc60774b409a677368ec15624f7558f288eb6ed6a6c56ec0f7df0a853d",
+        "geometry.json": "f8a9da9192f2f4ca4c1256ca2722e5ab38de43fd9846a6ad97f49225cbffdca9",
+        "physx.json": "2c7674a3b706547ebbfba8afd5049128187c71fb7ee25d7fcea16bf3f179e6cf",
+        "pose.json": "e836ef2276fde517fe449b94bb44067db8f8264282c85e6ecf4cb1ea67324c36",
+        "results.csv": "c7c45a6b328d8d89a1d1f8018e8d758184759938e7ab50c64b243af616a80343",
+        "scored.json": "ad63f3f043268e02c1a45e24f77cce815cf9387e09e6280e5165fbbd333cb877",
+        "tests.json": "58229a13dc56daccb870ba073065b295c4d00a85056e5fdab44ffb68006ea4cd"
+      },
+      "available_artifact_counts": {
+        "audit.json": 75,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 75,
+        "physx.json": 74,
+        "pose.json": 77,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 74
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 1,
+        "cavity_visibility_boundary": 73,
+        "drop_clearance_or_rim_failure": 2,
+        "rest_base_instability": 16,
+        "scale_depth_underfit": 17,
+        "view_occlusion_or_border_truncation": 0
+      },
+      "candidate_instances": 77,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "tyol",
+      "failed_export_audits": 1,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 4,
+        "L1_mesh_topology": 0,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 2,
+        "L3_mujoco_rest": 1,
+        "L3_physx_rest": 1
+      },
+      "label": "phase6ab/tyol/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 10,
+      "missing_artifact_types": [
+        "l0.json",
+        "triposg.json"
+      ],
+      "phase": "phase6ab",
+      "unmapped_failure_count": 0
+    },
+    {
+      "artifact_content_digests": {
+        "audit.json": "9661df73b4f9c11148c627e8877ca90ea74ff0acf2c682ab883ef7437bb1ee0e",
+        "failure_breakdown.csv": "7d1ca8e07b3b4a4fbd2d63132c77241124955911c60cc928d0f4ab9651b53ede",
+        "geometry.json": "0028be8d8dc9b50c1c51b0ad20895ee30506b65a1ef49f94d2bdfacd9b99fbbc",
+        "physx.json": "16cf0d473da36a9c56be6c83e292210dd2496a1ae7dbb7d7277524768341bfa9",
+        "pose.json": "9446f9476a7abb9fea8e3c06083c2096a2d3f09ea337de1f602b7feb78c418c8",
+        "results.csv": "e5ee47f107f23c861b4685f5656ea3f4db306b345f47ab0df412cec6ac0a1240",
+        "scored.json": "dde3702fc58070dada9b0b7e1af08f6d0e41c12bc5d66cecac0651484755e27d",
+        "tests.json": "ea5db1a00a4c06c2e52ecfa85d82714ba2eb61865eba3688326d143a3c30ccd1"
+      },
+      "available_artifact_counts": {
+        "audit.json": 44,
+        "failure_breakdown.csv": 1,
+        "geometry.json": 44,
+        "physx.json": 42,
+        "pose.json": 50,
+        "results.csv": 1,
+        "scored.json": 1,
+        "tests.json": 42
+      },
+      "candidate_diagnostic_counts": {
+        "appearance_vertex_color_blur": 0,
+        "aspect_collapse_or_topology_genus": 3,
+        "cavity_visibility_boundary": 47,
+        "drop_clearance_or_rim_failure": 0,
+        "rest_base_instability": 11,
+        "scale_depth_underfit": 7,
+        "view_occlusion_or_border_truncation": 0
+      },
+      "candidate_instances": 50,
+      "cross_checks": {
+        "breakdown_matches_results": true,
+        "scored_matches_results": true
+      },
+      "dataset": "hb",
+      "failed_export_audits": 2,
+      "failure_counts_by_stage": {
+        "L0": 2,
+        "L1_coacd_cavity": 0,
+        "L1_mesh_topology": 1,
+        "L1_scale_pose": 0,
+        "L2_vlm_physics": 0,
+        "L3_container_drop": 0,
+        "L3_mujoco_rest": 3,
+        "L3_physx_rest": 0
+      },
+      "label": "phase6ab/hb/run1",
+      "locked_evaluations": 20,
+      "locked_failures": 6,
+      "missing_artifact_types": [
+        "l0.json",
+        "triposg.json"
+      ],
+      "phase": "phase6ab",
+      "unmapped_failure_count": 0
+    }
+  ],
+  "stage_counting_unit": "first_failure per locked evaluation; skipped downstream stages are not failures",
+  "taxonomy_clusters": {
+    "appearance_vertex_color_blur": {
+      "definition": "No direct appearance gate measurements in the requested historical artifact schema; support remains zero.",
+      "historical_instance_count": 0,
+      "phase_dataset_distribution": {}
+    },
+    "aspect_collapse_or_topology_genus": {
+      "definition": "At least one reconstruction attempt has genus>10 or largest fraction<0.85; also includes selected closed meshes with genus>10.",
+      "historical_instance_count": 143,
+      "phase_dataset_distribution": {
+        "phase4/hb": 16,
+        "phase4/tyol": 7,
+        "phase4/ycbv": 18,
+        "phase5a/hb": 14,
+        "phase5a/tyol": 17,
+        "phase5a/ycbv": 16,
+        "phase5b/hb": 14,
+        "phase5b/tyol": 17,
+        "phase5b/ycbv": 16,
+        "phase6a/hb": 3,
+        "phase6a/tyol": 1,
+        "phase6ab/hb": 3,
+        "phase6ab/tyol": 1
+      }
+    },
+    "cavity_visibility_boundary": {
+      "definition": "Depth-carve reason equals no_free_space or no_accepted_recess. Does not establish oblique camera angle or a true cavity.",
+      "historical_instance_count": 485,
+      "phase_dataset_distribution": {
+        "phase5b/hb": 34,
+        "phase5b/tyol": 56,
+        "phase5b/ycbv": 52,
+        "phase6a/hb": 42,
+        "phase6a/tyol": 69,
+        "phase6a/ycbv": 53,
+        "phase6ab/hb": 47,
+        "phase6ab/tyol": 73,
+        "phase6ab/ycbv": 59
+      }
+    },
+    "drop_clearance_or_rim_failure": {
+      "definition": "At least one recorded failed drop in an engine whose rest passed; one membership even with multiple failed drops.",
+      "historical_instance_count": 12,
+      "phase_dataset_distribution": {
+        "phase4/ycbv": 1,
+        "phase5a/tyol": 3,
+        "phase5b/tyol": 2,
+        "phase6a/tyol": 2,
+        "phase6a/ycbv": 1,
+        "phase6ab/tyol": 2,
+        "phase6ab/ycbv": 1
+      }
+    },
+    "rest_base_instability": {
+      "definition": "At least one recorded engine rest pass=false; instability does not establish base warping as its cause.",
+      "historical_instance_count": 174,
+      "phase_dataset_distribution": {
+        "phase4/hb": 5,
+        "phase4/tyol": 7,
+        "phase4/ycbv": 13,
+        "phase5a/hb": 8,
+        "phase5a/tyol": 17,
+        "phase5a/ycbv": 9,
+        "phase5b/hb": 8,
+        "phase5b/tyol": 17,
+        "phase5b/ycbv": 8,
+        "phase6a/hb": 11,
+        "phase6a/tyol": 16,
+        "phase6a/ycbv": 14,
+        "phase6ab/hb": 11,
+        "phase6ab/tyol": 16,
+        "phase6ab/ycbv": 14
+      }
+    },
+    "scale_depth_underfit": {
+      "definition": "Accepted sensor-depth scale correction factor>1. This is observed enlargement, not proof of ground-truth scale error.",
+      "historical_instance_count": 92,
+      "phase_dataset_distribution": {
+        "phase6a/hb": 7,
+        "phase6a/tyol": 17,
+        "phase6a/ycbv": 22,
+        "phase6ab/hb": 7,
+        "phase6ab/tyol": 17,
+        "phase6ab/ycbv": 22
+      }
+    },
+    "view_occlusion_or_border_truncation": {
+      "definition": "Primary selected L0 frame explicitly has border=true; poor evaluation overlap alone is not attributed to occlusion.",
+      "historical_instance_count": 29,
+      "phase_dataset_distribution": {
+        "phase4/hb": 3,
+        "phase4/tyol": 4,
+        "phase4/ycbv": 2,
+        "phase5a/hb": 4,
+        "phase5a/tyol": 5,
+        "phase5a/ycbv": 1,
+        "phase5b/hb": 4,
+        "phase5b/tyol": 5,
+        "phase5b/ycbv": 1
+      }
+    }
+  },
+  "totals": {
+    "candidate_instances": 898,
+    "failure_counts_by_stage": {
+      "L0": 52,
+      "L1_coacd_cavity": 26,
+      "L1_mesh_topology": 7,
+      "L1_scale_pose": 5,
+      "L2_vlm_physics": 2,
+      "L3_container_drop": 11,
+      "L3_mujoco_rest": 18,
+      "L3_physx_rest": 19
+    },
+    "locked_evaluations": 300,
+    "locked_failures": 140
+  },
+  "version": "1.0"
+}

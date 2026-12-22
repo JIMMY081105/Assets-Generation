@@ -1,0 +1,197 @@
+{
+  "confidence_semantics": "Neutral prior for observed diagnostic support; zero for unsupported proposals. Online confidence uses a Beta(1,1) posterior over committed verified attempts only, not all attempted retries.",
+  "rules": [
+    {
+      "action_strategy": {
+        "action_type": "alternate_view",
+        "params": {
+          "ranking": "quality_times_unoccluded",
+          "seed": 0
+        }
+      },
+      "condition_thresholds": {
+        "border_touch_ratio_gt": 0,
+        "mask_quality_lt": 0.5
+      },
+      "confidence": 0.5,
+      "historical_phase_coverage": [
+        "phase4",
+        "phase5a",
+        "phase5b"
+      ],
+      "historical_support_count": 29,
+      "online_attempts": 0,
+      "online_verified_wins": 0,
+      "rule_id": "R01_border_truncation_view_switch",
+      "trigger_signatures": [
+        "border_truncation",
+        "low_mask_quality"
+      ],
+      "trigger_stage": "L0",
+      "verified_episodes": []
+    },
+    {
+      "action_strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "fallback": "multi_view",
+          "ranking": "quality_times_unoccluded",
+          "seed": 1
+        }
+      },
+      "condition_thresholds": {
+        "genus_gt": 10,
+        "lg_frac_lt": 0.85
+      },
+      "confidence": 0.5,
+      "historical_phase_coverage": [
+        "phase4",
+        "phase5a",
+        "phase5b",
+        "phase6a",
+        "phase6ab"
+      ],
+      "historical_support_count": 143,
+      "online_attempts": 0,
+      "online_verified_wins": 0,
+      "rule_id": "R02_geometry_collapse_or_topology_retry",
+      "trigger_signatures": [
+        "squashed_or_flattened",
+        "missing_parts_or_handle",
+        "high_genus",
+        "fragmented_mesh",
+        "degenerate_mesh",
+        "holes_or_floating_artifacts",
+        "geometry_incomplete"
+      ],
+      "trigger_stage": "L1",
+      "verified_episodes": []
+    },
+    {
+      "action_strategy": {
+        "action_type": "regenerate_pbr",
+        "params": {
+          "clean_background_matte": true,
+          "crop_padding_fraction": 0.1,
+          "ranking": "sharpest_unoccluded",
+          "seed": 1
+        }
+      },
+      "condition_thresholds": {},
+      "confidence": 0.0,
+      "historical_phase_coverage": [],
+      "historical_support_count": 0,
+      "online_attempts": 0,
+      "online_verified_wins": 0,
+      "rule_id": "R03_texture_fidelity_or_blur_retry",
+      "trigger_signatures": [
+        "texture_blur",
+        "texture_inconsistent",
+        "washed_out_graphics"
+      ],
+      "trigger_stage": "L1",
+      "verified_episodes": []
+    },
+    {
+      "action_strategy": {
+        "action_type": "preserve_solid",
+        "params": {
+          "force_hollowing": false,
+          "record_visibility_boundary": true
+        }
+      },
+      "condition_thresholds": {
+        "false_carve_fraction_max": 0
+      },
+      "confidence": 0.5,
+      "historical_phase_coverage": [
+        "phase5b",
+        "phase6a",
+        "phase6ab"
+      ],
+      "historical_support_count": 485,
+      "online_attempts": 0,
+      "online_verified_wins": 0,
+      "rule_id": "R04_cavity_visibility_boundary_guard",
+      "trigger_signatures": [
+        "no_free_space",
+        "no_accepted_recess"
+      ],
+      "trigger_stage": "L1",
+      "verified_episodes": []
+    },
+    {
+      "action_strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "frozen_downstream": true,
+          "ranking": "quality_times_unoccluded",
+          "seed": 1
+        }
+      },
+      "condition_thresholds": {},
+      "confidence": 0.5,
+      "historical_phase_coverage": [
+        "phase4",
+        "phase5a",
+        "phase5b",
+        "phase6a",
+        "phase6ab"
+      ],
+      "historical_support_count": 174,
+      "online_attempts": 0,
+      "online_verified_wins": 0,
+      "rule_id": "R05_rest_instability_geometry_retry",
+      "trigger_signatures": [
+        "rest_displacement",
+        "rest_tilt",
+        "rest_penetration",
+        "rest_instability"
+      ],
+      "trigger_stage": "L3",
+      "verified_episodes": []
+    },
+    {
+      "action_strategy": {
+        "action_type": "reconstruct",
+        "params": {
+          "coacd": {
+            "max_hulls": 48,
+            "seed": 0,
+            "threshold": 0.03,
+            "timeout_s": 180
+          },
+          "ranking": "opening_visibility",
+          "seed": 1
+        }
+      },
+      "condition_thresholds": {
+        "drop_pass_count_lt": 3,
+        "open_vessel_required": true,
+        "rest_pass_required": true
+      },
+      "confidence": 0.5,
+      "historical_phase_coverage": [
+        "phase4",
+        "phase5a",
+        "phase5b",
+        "phase6a",
+        "phase6ab"
+      ],
+      "historical_support_count": 12,
+      "online_attempts": 0,
+      "online_verified_wins": 0,
+      "rule_id": "R06_container_drop_clearance_retry",
+      "trigger_signatures": [
+        "missed_rim",
+        "through_bottom",
+        "hull_penetration",
+        "cavity_blocked",
+        "drop_clearance"
+      ],
+      "trigger_stage": "L3",
+      "verified_episodes": []
+    }
+  ],
+  "version": "1.0"
+}

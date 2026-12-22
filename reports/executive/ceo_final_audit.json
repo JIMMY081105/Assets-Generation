@@ -1,0 +1,43 @@
+{
+  "audit_utc": "2026-12-22T08:18:32.014905+00:00",
+  "checks": {
+    "frozen_4_baselines": {
+      "ok": true
+    },
+    "division_1": {
+      "ok": true,
+      "verdict": "PASS",
+      "max_kabsch_m": 0.0,
+      "max_vol_drift": 9.41838321359515e-16,
+      "redline_hits_6a": 0,
+      "redline_hits_6ab": 0
+    },
+    "division_2_local": {
+      "ok": true,
+      "verdict": "ALL_LOCAL_CHECKS_PASS",
+      "mp4_verified": 9,
+      "2b_assets": 35,
+      "2c_real_physics_pass": 5
+    },
+    "division_2a_live_a100_smoke": {
+      "ok": true,
+      "bop_gt_free": true,
+      "frozen_core_verified": true,
+      "wall_s": 358.92,
+      "passed_tracks": "5/8",
+      "containers_3_of_3": 1,
+      "local_usd_hulls": 48,
+      "local_mj_mass_kg": 0.15243,
+      "sample_sha256_ok": true
+    },
+    "lock_and_disk": {
+      "ok": true,
+      "gpu_lock_idle": true,
+      "div1_mb": 531.26,
+      "div2_mb": 122.35,
+      "total_sprint_mb": 653.61
+    }
+  },
+  "failures": [],
+  "VERDICT": "ALL_SPRINT_CHECKS_PASS"
+}

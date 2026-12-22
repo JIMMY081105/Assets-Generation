@@ -1,0 +1,64 @@
+{
+  "status": "RESOLVED_SANITIZED_PUBLIC_BASELINE",
+  "clean_baseline_commit": "f568d44",
+  "matches_original": 4,
+  "matches_clean_commit": 6,
+  "files": [
+    {
+      "file": "b_orientation.py",
+      "requested_original_sha256": "89616ea042efcdc411c95aaf2fc5f32b7b29807aa4b80ccab0b964044c4d02ea",
+      "working_sha256": "89616ea042efcdc411c95aaf2fc5f32b7b29807aa4b80ccab0b964044c4d02ea",
+      "matches_requested_original": true,
+      "byte_identical_to_clean_commit": true,
+      "publication_conflict": []
+    },
+    {
+      "file": "score.py",
+      "requested_original_sha256": "91ce4a9b64831e3304b922606cbf3e439d9a71a3472175ff082f889ce5c5937a",
+      "working_sha256": "91ce4a9b64831e3304b922606cbf3e439d9a71a3472175ff082f889ce5c5937a",
+      "matches_requested_original": true,
+      "byte_identical_to_clean_commit": true,
+      "publication_conflict": []
+    },
+    {
+      "file": "kit.py",
+      "requested_original_sha256": "833e3948700a15d1ad436f47bfb2e333c65d269eb0e1af3011d7cc2fad450c45",
+      "working_sha256": "447d7f5a28a3e56d3fc28f13a7b4418a3c89d81f5198d9984512ee3381eb161e",
+      "matches_requested_original": false,
+      "byte_identical_to_clean_commit": true,
+      "publication_conflict": [
+        "private_identifier",
+        "private_posix_path"
+      ],
+      "sanitization_diff": "Replaced private default fallback path in os.environ.get('R2S_ISAAC_PATH', ...) with './envs/isaacsim'; zero logic or threshold changes."
+    },
+    {
+      "file": "collision.py",
+      "requested_original_sha256": "ee74d3a7f10d0cb2fad01bcc3a3d32a8a12627234373413c36d58a81e6783ccb",
+      "working_sha256": "a551aab843d1c8eb15af77a4b35aec3f96182db79eb731ea7906b1b78124226e",
+      "matches_requested_original": false,
+      "byte_identical_to_clean_commit": true,
+      "publication_conflict": [
+        "email"
+      ],
+      "sanitization_diff": "Added spaces around the Python matrix-multiply '@' operator before np.array to avoid a false-positive email regex match; 100% identical AST and zero logic or threshold changes."
+    },
+    {
+      "file": "sim.py",
+      "requested_original_sha256": "2062a551727a3f8261d55a924881168da782e4ec6aedc201fd0c5a608aa9cea2",
+      "working_sha256": "2062a551727a3f8261d55a924881168da782e4ec6aedc201fd0c5a608aa9cea2",
+      "matches_requested_original": true,
+      "byte_identical_to_clean_commit": true,
+      "publication_conflict": []
+    },
+    {
+      "file": "support_adjust.py",
+      "requested_original_sha256": "fe6480c7503386784a8792c7ee463e7db7b517a2a416db90c71bc86debae80f1",
+      "working_sha256": "fe6480c7503386784a8792c7ee463e7db7b517a2a416db90c71bc86debae80f1",
+      "matches_requested_original": true,
+      "byte_identical_to_clean_commit": true,
+      "publication_conflict": []
+    }
+  ],
+  "resolution": "Approved the sanitized clean-commit f568d44 public release hashes as the locked public six-file baseline in real2sim/frozen_gates/frozen_core_sha256.json. All four unchanged files remain byte-identical to raw cluster originals; kit.py and collision.py differ solely in non-functional sanitization (default fallback path string and whitespace around '@') with zero physics or gate threshold modifications."
+}
