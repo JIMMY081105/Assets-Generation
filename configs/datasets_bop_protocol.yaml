@@ -1,0 +1,46 @@
+# Custom asset-generation protocol on public BOP data, not a BOP leaderboard task.
+schema_version: 1
+dataset_documentation: https://bop.felk.cvut.cz/datasets/
+denominator_per_dataset: 20
+total_locked_targets: 60
+replacement_allowed: false
+datasets:
+  ycbv:
+    name: YCB-Video
+    split: test
+    target_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    locked_roster: configs/targets_ycbv.json
+    role: development
+  tyol:
+    name: TYO-L
+    split: test
+    locked_roster: configs/targets_tyol.json
+    targets: 20
+    role: unseen_low_light_evaluation
+  hb:
+    name: HomebrewedDB
+    split: test_primesense
+    locked_roster: configs/targets_hb.json
+    targets: 20
+    role: unseen_evaluation
+generation_inputs: [RGB_sequence, first_frame_sensor_depth, depth_unit]
+scoring_only: [object_ID, ground_truth_masks, expected_container_label, reference_mass]
+sampling:
+  rgb_frames: 11
+  method: equidistant
+  scoring_mask_indices: [0, 2, 4, 6, 8, 10]
+matching:
+  assignment: Hungarian_maximum_sum_mean_visible_IoU
+  missing_view_IoU: 0
+  IoU_threshold: 0.50
+  threshold_applied: after_assignment
+acceptance:
+  require_all_stages: [L0, L1, L2, L3]
+  container_requirement: both_engines_3_of_3
+  missing_or_skipped_targets: counted_as_failure
+mass:
+  dataset: ycbv
+  references: [https://doi.org/10.1109/MRA.2015.2448951, https://doi.org/10.1177/0278364917700714]
+  metric: mean_per_object_absolute_percentage_error
+  hit_threshold_inclusive_percent: 20
+  slices: [full_L2, full_L3, paired_L2, paired_L3]

@@ -1,0 +1,69 @@
+# Documented protocol; the preserved core uses constants plus runtime_template.json.
+# This YAML is not a live override mechanism. Changing a value here does not alter
+# the frozen acceptance gates. Phase 7 fields are integration contracts only.
+schema_version: 1
+implementation: sanitized_phase6ab
+seed: 0
+units: {length: m, mass: kg, time: s, up_axis: Z, quaternion: wxyz}
+paths:
+  upstream_env: R2S_UPSTREAM_DIR
+  upstream_default: ./checkpoints/upstream
+  vlm_env: R2S_VLM_MODEL
+  vlm_default: ./checkpoints/Qwen3.5-2B
+  isaac_env: R2S_ISAAC_PATH
+  isaac_default: ./envs/isaacsim
+l0:
+  rgb_frames: 11
+  mask_frame_indices: [0, 2, 4, 6, 8, 10]
+  tracking: {depth: DA3-LARGE-1.1, masks: SAM-ViT-B, appearance: DINOv2-Large}
+  image_hw: [480, 640]
+  mask_hw: [336, 448]
+  minimum_track_frames: 3
+  minimum_area_px: 400
+  anonymous_track_limit: 8
+  metric_scale: first_frame_sensor_depth
+  label_feedback: false
+l1:
+  reconstruction: {current: TripoSG, tokens: 2048, steps: 50, guidance: 7}
+  pbr: {status: pending_track_1, uv_resolution: null, visual_gate: pending}
+  multiview_scale: {enabled: true, method: silhouette_and_visible_surface_depth, seed: 0}
+  tsdf:
+    enabled: true
+    evidence_required: observed_interior_free_space
+    pitch_m: 0.0015
+    minimum_views: 2
+    truncation_m: 0.024
+    minimum_weight: 1.4
+    free_share: 0.60
+    dominant_component_fraction: 0.85
+  coacd: {threshold: 0.03, max_hulls: 48, timeout_s: 180, seed: 0, attempts: 1}
+  rigid_pre_settle: {enabled: true, geometry_deformation: false}
+  object_extent_m: [0.005, 0.6]
+l2:
+  material_model: Qwen3.5-2B
+  mass_model: shell_fill_v1
+  greedy_calls: 1
+  max_new_tokens: 320
+  mass_kg: {exclusive_min: 0, inclusive_max: 10}
+  density_kg_m3: [10, 10000]
+  friction: 0 < dynamic <= static < 2
+  restitution_default: 0.05
+  export: {current: [OpenUSD, MuJoCo_XML], pbr_materials: pending_track_1}
+l3:
+  engines: [MuJoCo, NVIDIA_PhysX_5.1_CPU]
+  duration_s: 2.0
+  tail_s: 0.5
+  timestep_s: {mujoco: 0.00025, physx: 0.001}
+  max_rest_displacement_m: 0.01
+  max_rest_tilt_deg: 5.0
+  final_speed_exclusive_max_m_s: 0.02
+  max_penetration_m: 0.001
+  container_probe: {cube_edge_m: 0.02, mass_kg: 0.008, release_above_rim_m: 0.05}
+  drop_offsets_m: [0.0, -0.01, 0.01]
+  required: both_rest_and_all_three_drops_in_both_engines
+rsi:
+  status: pending_track_2
+  enabled: false
+  max_rounds: 2
+  gate_relaxation: false
+  memory_write_policy: dual_engine_verified_only

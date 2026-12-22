@@ -1,0 +1,223 @@
+{
+  "infra_retries_max": 1,
+  "l0": {
+    "appearance": {
+      "dim": 1024,
+      "dtype": "fp16",
+      "grid_hw": [
+        28,
+        37
+      ],
+      "input_hw": [
+        392,
+        518
+      ],
+      "patch_size": 14,
+      "path": "sg-model/image_encoder_dinov2",
+      "pool": "mask area weights, L2",
+      "weights_sha256": "399fba97a95f22c36834418bc69373364a99af3a1153da1c0fb31db567c92e23"
+    },
+    "association": {
+      "appearance": 0.54,
+      "area": 0.075,
+      "center_exp_bonus": 0.22,
+      "color": 0.04,
+      "context": 0.25,
+      "endpoint": 0.75,
+      "link_max_gap": 2,
+      "link_min": 0.45,
+      "radius": 0.125,
+      "stitch_max_gap": 5,
+      "stitch_median_radius_min": 0.6,
+      "stitch_min": 0.47
+    },
+    "iou_min": 0.5,
+    "match": "Hungarian maximizes sum of six-frame mean visible IoU within each scene; each missing view=0, threshold after assignment",
+    "min_area_px": 400,
+    "min_frames": 3,
+    "model": "DA3-LARGE-1.1, SAM ViT-B automatic grid 24, DINOv2-Large",
+    "planar_mode": "filter",
+    "planar_tau_m": 0.01,
+    "radius_ratio_min": 0.5,
+    "rank": "quality, DINO exterior ring contrast, capped height, fill, centrality, border contact, large area penalty, duration, appearance, area and radius stability",
+    "sam_light": {
+      "clip_limit": 2.5,
+      "dedup_iou": 0.8,
+      "method": "LAB L-only CLAHE; retain raw, add distinct proposals",
+      "tiles": [
+        8,
+        8
+      ],
+      "trigger": "valid < 16 and (gray std < 50 or gray mean < 110 or fraction gray < 48 exceeds .20)"
+    },
+    "scale": "median of first-frame sparse sensor depth m divided by predicted depth",
+    "table_plane": "seed 0 RANSAC 2000 fits, 5 mm inliers, median track p90 above plane",
+    "track_limit": 8,
+    "whole_over_subpart": "one overlap only, area >1.5x, coverage >.75, length >= prior - 1, score >=.88"
+  },
+  "l1": {
+    "auto_pose": "ICP and silhouettes, support plane and opening",
+    "cavity_depth_gt_m": 0.02,
+    "cavity_radius_gt_m": 0.023,
+    "coacd_threshold": 0.03,
+    "container_match_required": true,
+    "decimation": {
+      "first": 38000,
+      "second": 100000,
+      "second_only_raw_gt": 120000
+    },
+    "depth_carve": {
+      "anchor_fraction": 0.3,
+      "anchor_m": 0.018,
+      "bias_cap_m": 0.012,
+      "delta_m": 0.008,
+      "erosion_px": 3,
+      "face_limits": [
+        1200,
+        1800,
+        2800,
+        4200
+      ],
+      "floor_core_m": 0.015,
+      "floor_quantile": 0.9,
+      "free_share": 0.6,
+      "level": 0.475,
+      "max_extent_voxels": 450,
+      "max_fraction": 0.75,
+      "max_std_m": 0.01,
+      "median_px": 5,
+      "min_anchors": 24,
+      "min_component": 0.85,
+      "min_confidence": 0.35,
+      "min_da3_views": 2,
+      "min_fraction": 0.05,
+      "min_parallax_deg": 3.0,
+      "min_rim_support": 0.25,
+      "min_weight": 1.4,
+      "noise_m": 0.01,
+      "opening_width": 5,
+      "pitch_m": 0.0015,
+      "plane_radius_m": 0.023,
+      "protection_layers": 4,
+      "rim_sectors": 24,
+      "robust_m": 0.012,
+      "sigma_voxels": 1.0,
+      "tau_m": 0.024,
+      "veto_m": 0.005
+    },
+    "dimensions_m": [
+      0.005,
+      0.6
+    ],
+    "max_hulls": 48,
+    "min_main_face_fraction": 0.85,
+    "sg": "TripoSG 2048 tokens, 50 steps, guidance 7",
+    "stability_views_max": 1,
+    "timeout_s": 180,
+    "views": {
+      "alternate_stop_genus": 1,
+      "criterion": "largest edge-connected oriented watertight volume, >=0.85 face fraction",
+      "order": "descending L0 quality",
+      "primary_max_genus": 10
+    },
+    "voxel_remesh": {
+      "closing_iterations": 2,
+      "fallback_only": true,
+      "max_extent_voxels": 450,
+      "min_genus_gt": 5,
+      "pad": 4,
+      "pitch_m": 0.0015
+    }
+  },
+  "l2": {
+    "density_kg_m3": [
+      10,
+      10000
+    ],
+    "dimensions": "dimensions_pre_adjust_m",
+    "friction": "0<dynamic<=static<2",
+    "greedy_calls": 1,
+    "mass_kg": "(0,10]",
+    "max_new_tokens": 320,
+    "method": "shell_fill_v1",
+    "model": "Qwen3.5-2B",
+    "model_path": "./checkpoints/Qwen3.5-2B",
+    "prompt_template_sha256": "b640f6f57a9b765a8a0f0973097dcf7636b2b610590a3cfa861da144f405ab70",
+    "restitution_default": 0.05,
+    "usd_independent_reload": true
+  },
+  "l3": {
+    "cube_bottom_above_rim_m": 0.05,
+    "cube_kg": 0.008,
+    "cube_m": 0.02,
+    "dt_s": [
+      0.00025,
+      0.001
+    ],
+    "duration_s": 2,
+    "engines": [
+      "MuJoCo",
+      "PhysX CPU"
+    ],
+    "final_speed_lt_m_s": 0.02,
+    "max_displacement_m": 0.01,
+    "max_penetration_m": 0.001,
+    "max_tilt_deg": 5,
+    "offsets_m": [
+      0,
+      -0.01,
+      0.01
+    ],
+    "require": "both rest and both 3/3 if open container",
+    "tail_s": 0.5
+  },
+  "limits": {
+    "collision": 3,
+    "data": 4,
+    "export": 2,
+    "gpu_queue": 1,
+    "mujoco": 2,
+    "physx": 1,
+    "pose": 2,
+    "threads_per_coacd": 4,
+    "vlm": 1,
+    "writer": 1
+  },
+  "per_task_process_watchdog_s": 600,
+  "pilot": "first 2 anonymous tracks of first scene, retained. Single GPU lock throughout. 1 Hz cgroup sampling. Backpressure at 40 GiB non-file or GPU free below 14 GiB or disk free below 5 GiB or cpu>28 cores.",
+  "policy": "Only one new unused view after successful collision and cap_exceeded. No repeat of a failed inference, geometry, simulation or algorithmic timeout. Shared L0, parallel L3, no label feedback.",
+  "quota_cores": 32,
+  "quota_gib": 50,
+  "seed": 0,
+  "shared": true,
+  "stages": [
+    "L0",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "support_adjustment": {
+    "angle_caps_deg": [
+      30,
+      10
+    ],
+    "dt_s": 0.00025,
+    "duration_s": 2,
+    "duration_stage1_s": 1.0,
+    "duration_stage2_s": 1.0,
+    "final_speed_lt_m_s": 0.001,
+    "friction": [
+      0.5,
+      0.001,
+      0.0001
+    ],
+    "kappa_stage1": 2.0,
+    "kappa_stage2": 10.0,
+    "method": "C2b-B",
+    "noop_lt_deg": 0.1,
+    "still_lt_deg": 0.05,
+    "still_window_s": 0.25,
+    "uniform_density_kg_m3": 1000.0
+  },
+  "units": "m kg s, right-handed +Z up, bottom centre, wxyz"
+}

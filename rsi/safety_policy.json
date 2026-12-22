@@ -1,0 +1,6 @@
+{
+  "forbidden_terms": ["mug", "drill", "sugar", "mustard", "pitcher", "jello", "gelatin", "cracker", "coffee", "cup", "bowl", "cow", "clamp", "banana", "box", "can", "bottle", "pudding", "bleach", "scissors", "marker"],
+  "forbidden_patterns": ["(?i)(?:[a-z]+_id[0-9]+|s[0-9]{3}_t[0-9]+)", "(?i)[a-z]:[\\\\/]", "(?:[0-9]{1,3}\\.){3}[0-9]{1,3}", "(?i)/(?:cephfs|home|root|localssd)/", "(?i)(?:ssh|root)@", "(?i)(?:username|hostname|ssh_port)"],
+  "forbidden_input_parts": ["scoring_only", "gt_masks", "gt_poses", "gt_cad", "reference_weights"],
+  "historical_dataset_labels": ["ycbv", "tyol", "hb"]
+}

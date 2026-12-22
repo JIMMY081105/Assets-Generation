@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "scene": "004",
+    "expected_container": false,
+    "mask_sha256": "2f8d7f3601e026892ecc5d6900e0546fa66b8692994099f046ec404ceb96b1cd"
+  },
+  {
+    "id": 2,
+    "scene": "002",
+    "expected_container": false,
+    "mask_sha256": "c952b7d45b5e6ed82582231abe1d5d07067477fdf261a570b3a3677d8311e699"
+  },
+  {
+    "id": 3,
+    "scene": "005",
+    "expected_container": false,
+    "mask_sha256": "8d7b1b85c5e1bf11853681fe89567674f6084561bf4b8d87df276c2f55c6b79e"
+  },
+  {
+    "id": 4,
+    "scene": "003",
+    "expected_container": false,
+    "mask_sha256": "2b5ce3e2bc4df5ece945ddee8fa6aadce2342e3bc659bfcf233f6ba0b0974e3c"
+  },
+  {
+    "id": 5,
+    "scene": "007",
+    "expected_container": false,
+    "mask_sha256": "48b7558096a1ad8b43b8008a6f4b062c1120c909d513383df117d92112f1be5a"
+  },
+  {
+    "id": 6,
+    "scene": "006",
+    "expected_container": true,
+    "mask_sha256": "27bdaed111c2e1d94e6154d529764a3f05bec5ec23ab05df99c0160a7728d891"
+  },
+  {
+    "id": 7,
+    "scene": "002",
+    "expected_container": false,
+    "mask_sha256": "c0d5fa29e4a99c9408d8bafcd4571917c62f76634ec638eb012c95d547054780"
+  },
+  {
+    "id": 8,
+    "scene": "006",
+    "expected_container": false,
+    "mask_sha256": "198e3041e6ce1edb5bb7c0a2c08ab5a14e48a78ec5df3f08c0cf987abc46d163"
+  },
+  {
+    "id": 9,
+    "scene": "003",
+    "expected_container": false,
+    "mask_sha256": "3f2f46340a831633ad0d0be7417ef4aa1c73123a0eb6ae6c7ef240c6cdca02f5"
+  },
+  {
+    "id": 10,
+    "scene": "007",
+    "expected_container": false,
+    "mask_sha256": "8079d1ece5a704836b4d382d2605a0b4e8facb06c271032ec347821376d982e4"
+  },
+  {
+    "id": 11,
+    "scene": "008",
+    "expected_container": false,
+    "mask_sha256": "375ee0c49a4644d87ceee7b67c64e6b10776410c76bc38944c565273585fc916"
+  },
+  {
+    "id": 12,
+    "scene": "005",
+    "expected_container": false,
+    "mask_sha256": "37d2e7cf05258826bef6aa79d1a33fe78a1404ca3a6a0069cbcfb6d56eca6876"
+  },
+  {
+    "id": 13,
+    "scene": "006",
+    "expected_container": false,
+    "mask_sha256": "a0f1607035cf4e5d1fc3e11f7189cf1ab47bca4cc6c6f53d86ede2472fcf0f44"
+  },
+  {
+    "id": 14,
+    "scene": "006",
+    "expected_container": false,
+    "mask_sha256": "bd9ba693d040f866abf079c601de3da8c791c2cd4400a19e5d818a93fd12185a"
+  },
+  {
+    "id": 15,
+    "scene": "005",
+    "expected_container": false,
+    "mask_sha256": "af123a91f1047a3fed35ef7608c2d80e4715fe64b0a91264154cd7ab799e3f25"
+  },
+  {
+    "id": 16,
+    "scene": "004",
+    "expected_container": false,
+    "mask_sha256": "97839b33956425c125fee6c089cadc8d4b988662137130bdeee99461782f852e"
+  },
+  {
+    "id": 17,
+    "scene": "004",
+    "expected_container": false,
+    "mask_sha256": "abc3c0abbbfe988a6814b2565d6915a39c20bd3f794d54a553942bca05989b84"
+  },
+  {
+    "id": 18,
+    "scene": "007",
+    "expected_container": false,
+    "mask_sha256": "7c518d6de496fb2c6dacd6d7c203297002a250660b49b7f369b8aa579877093d"
+  },
+  {
+    "id": 19,
+    "scene": "003",
+    "expected_container": false,
+    "mask_sha256": "2f10d2b2903dc611ae3d395941d68e5811b46fddeff77d7b1bc155a54d8fd23b"
+  },
+  {
+    "id": 20,
+    "scene": "008",
+    "expected_container": true,
+    "mask_sha256": "8fd533c4eb1f456ff0b410f90e8e59c270152bbcf1488d8d6473ebbf6e4a3e91"
+  }
+]

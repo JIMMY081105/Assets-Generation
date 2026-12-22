@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "scope": "Local CPU scaffold checks only; no GPU inference or new simulation",
+  "syntax_python_modules": 27,
+  "core_function_class_ASTs_unchanged": 24,
+  "sanitized_core_lock_files": 27,
+  "stage_only_video_frames": 11,
+  "stage_only_bop_gt_free": true,
+  "core_tamper_rejected": true,
+  "source_workspace_overlap_rejected": true,
+  "historical_report_generation": true,
+  "historical_report_anonymous_tracks": 61,
+  "historical_report_accepted_tracks": 37,
+  "score_target_records": 320,
+  "score_tamper_rejected": true,
+  "json_yaml_parse": "PASS",
+  "protected_source_files_hash_rechecked": 63,
+  "protected_source_files_changed": 0,
+  "sanitizer_controls": [
+    {
+      "check": "all_explicit_redline_samples",
+      "samples": 43,
+      "pass": true
+    },
+    {
+      "check": "clean_repository_positive_control",
+      "pass": true
+    },
+    {
+      "check": "worktree_leaks_and_nonzero_exit",
+      "pass": true
+    },
+    {
+      "check": "index_only_leak_and_staged_diff",
+      "pass": true
+    },
+    {
+      "check": "utf16_text",
+      "pass": true
+    },
+    {
+      "check": "json_unicode_escape",
+      "pass": true
+    },
+    {
+      "check": "ignored_files_scanned",
+      "pass": true
+    },
+    {
+      "check": "oversized_file",
+      "pass": true
+    },
+    {
+      "check": "bytecode_and_cache_directory",
+      "pass": true
+    },
+    {
+      "check": "local_git_config",
+      "pass": true
+    },
+    {
+      "check": "JPEG_comment_metadata",
+      "pass": true
+    },
+    {
+      "check": "positive_control_after_cleanup",
+      "pass": true
+    },
+    {
+      "check": "PNG_compressed_international_text_metadata",
+      "pass": true
+    }
+  ],
+  "figures_visually_reviewed": [
+    "panorama_35_assets.jpg",
+    "franka_closed_loop_showcase.jpg",
+    "dual_engine_drop_proof.jpg"
+  ],
+  "limitations": [
+    "Full model inference and dual-engine rerun not executed",
+    "Phase 7 PBR and RSI pending",
+    "CPU report counts anonymous tracks, distinct from locked 20-target benchmark counts"
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "source_sha256": "eea73fa045850c2fd966c352ac84b6fa294b84b3494bead57ab4d797edf0774c",
+  "historical_assets": [
+    {
+      "dataset": "ycbv",
+      "id": 1,
+      "track": "s048_t02",
+      "source_phase": "Phase 5A",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 2,
+      "track": "s050_t01",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 3,
+      "track": "s049_t01",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 5,
+      "track": "s050_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 6,
+      "track": "s048_t01",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 7,
+      "track": "s058_t04",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 8,
+      "track": "s058_t01",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 9,
+      "track": "s049_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 11,
+      "track": "s052_t02",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 12,
+      "track": "s051_t02",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 14,
+      "track": "s048_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": true,
+      "mujoco_drops": "3/3",
+      "physx_drops": "3/3"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 15,
+      "track": "s050_t03",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 17,
+      "track": "s051_t04",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "ycbv",
+      "id": 19,
+      "track": "s048_t03",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 1,
+      "track": "s004_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 2,
+      "track": "s002_t01",
+      "source_phase": "Phase 4 (Frozen)",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 3,
+      "track": "s005_t05",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 4,
+      "track": "s003_t03",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 5,
+      "track": "s007_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 9,
+      "track": "s003_t01",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 10,
+      "track": "s007_t01",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 11,
+      "track": "s008_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 12,
+      "track": "s005_t06",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 14,
+      "track": "s006_t02",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 16,
+      "track": "s004_t04",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "hb",
+      "id": 17,
+      "track": "s004_t03",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 1,
+      "track": "s001_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 2,
+      "track": "s002_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 9,
+      "track": "s009_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 12,
+      "track": "s012_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 14,
+      "track": "s014_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 16,
+      "track": "s016_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 17,
+      "track": "s017_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 18,
+      "track": "s018_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": false,
+      "mujoco_drops": "N/A",
+      "physx_drops": "N/A"
+    },
+    {
+      "dataset": "tyol",
+      "id": 19,
+      "track": "s019_t00",
+      "source_phase": "Phase 5B",
+      "expected_container": true,
+      "mujoco_drops": "3/3",
+      "physx_drops": "3/3"
+    }
+  ]
+}

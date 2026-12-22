@@ -1,0 +1,14 @@
+# Core CPU geometry / audit dependencies. Upstream model environments and the
+# licensed Isaac installation are provisioned separately; see docs/SETUP.md.
+numpy>=1.26
+scipy>=1.11
+Pillow>=10
+opencv-python>=4.8
+trimesh>=4
+coacd>=1.0
+fast-simplification>=0.1
+scikit-image>=0.22
+mujoco>=3.2
+usd-core>=24.3
+PyYAML>=6
+# These ranges describe dependencies, not a fully reproduced environment lock.

@@ -1,0 +1,8 @@
+{
+  "model_candidates": [
+    "./checkpoints/Qwen3.5-9B",
+    "./checkpoints/Qwen3.5-2B"
+  ],
+  "historical_runs": [],
+  "notes": "Set RSI_VLM_MODEL to override the local VLM checkpoint directory."
+}
